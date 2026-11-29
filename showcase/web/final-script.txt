@@ -69,19 +69,19 @@ Transition: To try a different layout, we also need to move furniture independen
 
 What can we change after a scan?
 
-Recording 0:00–0:32 — Hold the matching room views. The narration identifies the sofa, doorway and peninsula.
+Recording 0:00–0:32 — Hold the two views of the living room. The sofa markers appear as the narration introduces the labelled box.
 
-Both views show the living room we scanned. Start with the sofa on the right. In the scan, you can even see a bag on the seat. Now look at the same spot in the replica. The doorway and kitchen peninsula are still in place. That gives us a reference for planning: we can change one object and see what that change means for the rest of the room.
+These views show the same living room. On the left, the LiDAR scan captured the sofa and even the bag on the seat. On the right is a layout we can edit. Our starting point for matching furniture is a labelled box: the label tells us what to look for, and the box tells us how much space it occupies, where it sits and which way it faces.
 
 ────────────────
 
-05:32–06:12  |  CAD replica  |  CAD replica · Editable objects
+05:32–06:12  |  CAD replica  |  CAD replica · CAD retrieval
 
-How does a chair become editable?
+Which CAD chair fits this box?
 
-Recording 0:32–1:12 — Cut to the MultiScan bedroom and its isolated chair. Keep both in frame through the explanation of the object bounds.
+Recording 0:32–1:12 — Hold the box and the fitted chair in the same view. For Q&A: the two candidates are ranked by their mean absolute relative error in width, depth and height before fitting.
 
-This bedroom shows how we generate editable furniture in our two MultiScan cases. The dataset supplies a label and a three-dimensional box for each annotated item. For a chair, the box tells our Blender script where the chair is, how wide and tall it is, and which way it faces. The script uses those values to build a chair and group its parts. The chair on the right is isolated from this very scene. Moving it leaves the desk and floor in place.
+Here is a chair box from the MultiScan bedroom. We left the original chair out of the search. The label narrows the library to chairs. Of the two candidates in this demo, we picked the one closest in width, depth and height. On the right, a copy of that asset fits the box and faces the desk at the recorded angle. It stays a separate CAD object: we can resize it, turn it or move it without moving the desk.
 
 ────────────────
 

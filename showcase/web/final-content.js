@@ -138,7 +138,7 @@ const stops = [
     "tab": "Scan + CAD",
     "kicker": "CAD replica · Scan + CAD",
     "title": "What can we change after a scan?",
-    "body": "Depth fusion recovers the room at real scale. The editable replica represents the sofa, doorway and peninsula individually.",
+    "body": "LiDAR gives us the room geometry at real scale. For each item, a labelled 3D box records its category, dimensions, centre and rotation.",
     "frames": [
       {
         "src": "assets/overview.jpg",
@@ -151,32 +151,32 @@ const stops = [
         "alt": "Matching view of the doorway, kitchen peninsula and sofa as separate modelled objects."
       }
     ],
-    "talk": "Both views show the living room we scanned. Start with the sofa on the right. In the scan, you can even see a bag on the seat. Now look at the same spot in the replica. The doorway and kitchen peninsula are still in place. That gives us a reference for planning: we can change one object and see what that change means for the rest of the room.",
-    "action": "Hold the matching room views. The narration identifies the sofa, doorway and peninsula.",
+    "talk": "These views show the same living room. On the left, the LiDAR scan captured the sofa and even the bag on the seat. On the right is a layout we can edit. Our starting point for matching furniture is a labelled box: the label tells us what to look for, and the box tells us how much space it occupies, where it sits and which way it faces.",
+    "action": "Hold the two views of the living room. The sofa markers appear as the narration introduces the labelled box.",
     "bridge": ""
   },
   {
     "id": "replica-objects",
     "chapter": 4,
     "time": "05:32–06:12",
-    "tab": "Editable objects",
-    "kicker": "CAD replica · Editable objects",
-    "title": "How does a chair become editable?",
-    "body": "In our two MultiScan cases, a Blender script reads each labelled object’s size, centre and orientation. It uses those values to generate and place the furniture.",
+    "tab": "CAD retrieval",
+    "kicker": "CAD replica · CAD retrieval",
+    "title": "Which CAD chair fits this box?",
+    "body": "Filter by category, then compare width, depth and height. Fit a copy of the closest chair to the box and align it with the recorded position and rotation.",
     "frames": [
       {
-        "src": "assets/final/73-model.webp",
-        "label": "MultiScan bedroom · two desk chairs",
-        "alt": "Overhead replica of the bedroom with two chairs beside the desks."
+        "src": "assets/final/replica-chair-box.webp",
+        "label": "Chair box · 77 × 68 × 98 cm (W × D × H)",
+        "alt": "A green wireframe shows the labelled chair box at the desk in the MultiScan bedroom."
       },
       {
-        "src": "assets/final/replica-chair.webp",
-        "label": "Chair 35 · annotated footprint ≈ 77 × 68 cm",
-        "alt": "An isolated office chair from the generated bedroom scene, showing its seat, back and base."
+        "src": "assets/final/replica-chair-match.webp",
+        "label": "Retrieved chair · fitted to the box",
+        "alt": "Same view with a copy of the closest CAD chair at the box centre and rotation. The neighbouring chair and desk stay in place."
       }
     ],
-    "talk": "This bedroom shows how we generate editable furniture in our two MultiScan cases. The dataset supplies a label and a three-dimensional box for each annotated item. For a chair, the box tells our Blender script where the chair is, how wide and tall it is, and which way it faces. The script uses those values to build a chair and group its parts. The chair on the right is isolated from this very scene. Moving it leaves the desk and floor in place.",
-    "action": "Cut to the MultiScan bedroom and its isolated chair. Keep both in frame through the explanation of the object bounds.",
+    "talk": "Here is a chair box from the MultiScan bedroom. We left the original chair out of the search. The label narrows the library to chairs. Of the two candidates in this demo, we picked the one closest in width, depth and height. On the right, a copy of that asset fits the box and faces the desk at the recorded angle. It stays a separate CAD object: we can resize it, turn it or move it without moving the desk.",
+    "action": "Hold the box and the fitted chair in the same view. For Q&A: the two candidates are ranked by their mean absolute relative error in width, depth and height before fitting.",
     "bridge": ""
   },
   {
