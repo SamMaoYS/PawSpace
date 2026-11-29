@@ -65,15 +65,19 @@ Transition: To try a different layout, we also need to move furniture independen
 
 ────────────────
 
-06:35–08:00  |  CAD replica  |  CAD · preparing the alternatives
+06:35–08:00  |  CAD replica  |  Scan to CAD · Our living room
 
-Keep the room. Try a different arrangement.
+Where should the cat bed go?
 
-On screen: Identify the same sofa, doorway and peninsula in both views.
+On screen: Start on Scan + CAD. At 0:30 select A · Sofa centre. At 0:50 select B · Window end and point to the door frame.
 
-Find the doorway, the sofa and the kitchen peninsula in the scan. Now find the same three landmarks in the replica. Their positions match, which lets us change a single object and measure the result from the same viewpoint. We do the modelling and prepare the layouts. The household gets to answer a more familiar question: which activities should this room still support? We captured the first living room ourselves. For the other two cases we built replicas from existing scans. These are three separate homes, each with its own priorities. For each one, we will finish with a decision the household can try on site.
+Look at the sofa on the right in both views. The scan even picked up the bag on the seat. To plan the room, we needed the sofa’s size and position. Using the measured scan as a guide, we rebuilt the room in Blender, with furniture we could move one piece at a time.
 
-Transition: Our first household is preparing for a cat and needs places for four items.
+Here’s our first placement. The dashed line marks a fifty-by-forty-centimetre cat bed. It fits in front of the sofa, but where would you put your feet when you stand up?
+
+Watch the bed as I switch to B. We’ve moved it sixty centimetres towards the window. The middle is clear now, but the bed’s outline comes within about eighteen centimetres of the fixed door frame. Before buying, we’d tape out that footprint at home and open the door all the way.
+
+Transition: One scan let us compare two options. Now let’s use the same room to plan for all four pet supplies.
 
 ────────────────
 

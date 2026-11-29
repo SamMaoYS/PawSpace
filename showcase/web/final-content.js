@@ -135,24 +135,51 @@ const stops = [
     "id": "replica",
     "chapter": 4,
     "time": "06:35–08:00",
-    "kicker": "CAD · preparing the alternatives",
-    "title": "Keep the room. Try a different arrangement.",
-    "body": "The textured scan is on the left and the scale replica is on the right. Our team can move furniture and draw a product footprint while the resident describes how they use the room.",
-    "frames": [
+    "kicker": "Scan to CAD · Our living room",
+    "title": "Where should the cat bed go?",
+    "body": "We used the measured scan as a reference in Blender. We rebuilt the walls, doorway and furniture as separate objects so we could test layouts at the scale of the real room.",
+    "views": [
       {
-        "src": "assets/overview.jpg",
-        "label": "Textured scan · doorway, sofa and peninsula",
-        "alt": "Textured scan · doorway, sofa and peninsula"
+        "button": "Scan + CAD",
+        "heading": "Find the same sofa",
+        "detail": "Look to the right of the kitchen peninsula in both views. Select A and B to try two positions for a cat bed.",
+        "frames": [
+          {
+            "src": "assets/overview.jpg",
+            "label": "On-site scan · captured surfaces",
+            "alt": "Textured scan of our living room, with the entrance on the left, peninsula in the middle and sofa on the right."
+          },
+          {
+            "src": "assets/design-views/overview.jpg",
+            "label": "Blender replica · editable objects",
+            "alt": "Matching CAD view with the same entrance, peninsula and sofa rebuilt in place."
+          }
+        ]
       },
       {
-        "src": "assets/design-views/overview.jpg",
-        "label": "CAD replica · the same three landmarks",
-        "alt": "CAD replica · the same three landmarks"
+        "button": "A · Sofa centre",
+        "heading": "50 × 40 cm",
+        "detail": "The dashed line marks the bed’s outer footprint. In front of the middle of the sofa, it takes up space where people put their feet.",
+        "frames": [{
+          "src": "assets/final/replica-bed-centre.webp",
+          "label": "A · Cat bed in front of the two seat cushions",
+          "alt": "Close-up of the CAD sofa. The green cat bed and its dashed outline sit in front of the gap between the cushions."
+        }]
+      },
+      {
+        "button": "B · Window end",
+        "heading": "≈ 18 cm to the door frame",
+        "detail": "The centre is free for someone to stand up. The bed is now close to the fixed door frame. Tape the outline on the floor and try the full door swing.",
+        "frames": [{
+          "src": "assets/final/replica-bed-window.webp",
+          "label": "B · Same footprint, moved 60 cm towards the window",
+          "alt": "Same camera and furniture as A. The cat bed now sits near the window-side arm, beside the interior door."
+        }]
       }
     ],
-    "talk": "Find the doorway, the sofa and the kitchen peninsula in the scan. Now find the same three landmarks in the replica. Their positions match, which lets us change a single object and measure the result from the same viewpoint. We do the modelling and prepare the layouts. The household gets to answer a more familiar question: which activities should this room still support? We captured the first living room ourselves. For the other two cases we built replicas from existing scans. These are three separate homes, each with its own priorities. For each one, we will finish with a decision the household can try on site.",
-    "action": "Identify the same sofa, doorway and peninsula in both views.",
-    "bridge": "Our first household is preparing for a cat and needs places for four items."
+    "talk": "Look at the sofa on the right in both views. The scan even picked up the bag on the seat. To plan the room, we needed the sofa’s size and position. Using the measured scan as a guide, we rebuilt the room in Blender, with furniture we could move one piece at a time.\n\nHere’s our first placement. The dashed line marks a fifty-by-forty-centimetre cat bed. It fits in front of the sofa, but where would you put your feet when you stand up?\n\nWatch the bed as I switch to B. We’ve moved it sixty centimetres towards the window. The middle is clear now, but the bed’s outline comes within about eighteen centimetres of the fixed door frame. Before buying, we’d tape out that footprint at home and open the door all the way.",
+    "action": "Start on Scan + CAD. At 0:30 select A · Sofa centre. At 0:50 select B · Window end and point to the door frame.",
+    "bridge": "One scan let us compare two options. Now let’s use the same room to plan for all four pet supplies."
   },
   {
     "id": "first-home",

@@ -68,11 +68,41 @@ function productCard(product) {
   card.append(field, caption);
   return card;
 }
+function showReplica(media, views) {
+  const controls = make('div');
+  controls.className = 'replica-controls';
+  controls.setAttribute('role', 'group');
+  controls.setAttribute('aria-label', 'Compare the scan and two cat bed placements');
+  const frames = make('div');
+  frames.id = 'replica-frames';
+  const reading = el('replica-reading');
+  function select(index) {
+    const view = views[index];
+    Array.from(controls.children).forEach((button, i) => {
+      button.setAttribute('aria-pressed', String(i === index));
+    });
+    frames.className = 'frames count-' + view.frames.length;
+    frames.replaceChildren(...view.frames.map(figure));
+    reading.replaceChildren(make('h2', view.heading), make('p', view.detail));
+  }
+  views.forEach((view, i) => {
+    const button = make('button', view.button);
+    button.type = 'button';
+    button.setAttribute('aria-controls', 'replica-frames replica-reading');
+    button.onclick = () => select(i);
+    controls.append(button);
+  });
+  media.append(controls, frames);
+  select(0);
+}
 function showVisual(step) {
   const media = el('media');
   media.replaceChildren();
   media.className = '';
-  if (step.video) {
+  el('replica-reading').hidden = !step.views;
+  if (step.views) {
+    showReplica(media, step.views);
+  } else if (step.video) {
     const video = make('video');
     video.muted = true;
     video.autoplay = true;
