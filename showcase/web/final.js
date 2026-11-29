@@ -99,9 +99,14 @@ function showVisual(step) {
     }
   }
 }
+function currentSlide() {
+  const hash = location.hash.slice(1);
+  const id = ({'chair-test': 'pet-layout', 'chair-choice': 'pet-routes'})[hash] || hash;
+  return Math.max(0, stops.findIndex(s => s.id === id));
+}
 let page = 0;
 function draw() {
-  page = Math.max(0, stops.findIndex(s => s.id === location.hash.slice(1)));
+  page = currentSlide();
   const s = stops[page];
   el('eyebrow').textContent = s.kicker;
   el('title').textContent = s.title;
@@ -130,8 +135,7 @@ function draw() {
   document.title = s.title + ' · PawSpace';
 }
 function move(delta) {
-  const current = stops.findIndex(s => s.id === location.hash.slice(1));
-  const next = stops[Math.max(0, current) + delta];
+  const next = stops[currentSlide() + delta];
   if (next) location.hash = next.id;
 }
 chapters.forEach((name, i) => el('chapters').append(link(name, '#' + stops.find(s => s.chapter === i).id)));

@@ -255,136 +255,175 @@ const stops = [
     "id": "pet-zones",
     "chapter": 5,
     "time": "11:30–12:05",
-    "kicker": "Case 2 · Living room with cats",
-    "title": "Where can someone crouch to scoop the litter?",
-    "body": "A storage box borders one side of the tray. An armchair limits the other. The household also needs to reach the water bowls and lift out the bedding near the sofa and TV.",
+    "kicker": "Case 2 · The living room today",
+    "title": "Two cages, one cat carpet. Where are they now?",
+    "body": "The mint cage sits left of the TV stand. The white carrier is tucked against the sofa. The light padded cat carpet lies under the TV stand, where the shelf covers much of it.",
     "frames": [
       {
-        "src": "assets/final/83-scan.webp",
-        "label": "Living room · existing furniture and pet supplies",
-        "alt": "Living room · existing furniture and pet supplies"
+        "src": "assets/final/mint-cage.webp",
+        "label": "① Mint cage · left of the TV",
+        "alt": "Mint cage with a round entrance and a dark grid mat outside."
       },
       {
-        "src": "assets/final/zone-2.webp",
-        "label": "Close-up · litter tray beside the storage box",
-        "alt": "Close-up · litter tray beside the storage box"
+        "src": "assets/final/white-cage.webp",
+        "label": "② White carrier · sofa end",
+        "alt": "White handled carrier on the floor between the sofa and a cardboard box."
+      },
+      {
+        "src": "assets/final/tv-cat-carpet.webp",
+        "label": "③ Cat carpet · under the TV",
+        "alt": "Light padded cat carpet beneath the TV stand, partly hidden by the shelf."
       }
     ],
-    "talk": "Look first at the whole room. The cats already have two familiar beds, bowls by the window and a litter tray. Now look at the close-up. The storage box sits right beside the tray. A person needs space to crouch, turn and lift a bag. Moving the tray would change the cats’ routine. The household wants to see whether rearranging the seating can solve the problem.",
-    "action": "Point to the armchair in the overview and the storage box in the close-up.",
-    "bridge": "If the tray stays, what can move?"
+    "talk": "Here are the actual objects before we change anything. Look at the round entrance in the mint cage beside the TV. The second cage is the smaller white carrier with a handle, beside the sofa. In the third image, follow the legs of the TV stand down to the floor. That light padded piece is the cat carpet. Someone has to reach under the shelf to lift it out. The dark grid by the mint cage entrance is a separate mat.",
+    "action": "Show all three original camera views. Point out the light carpet under the shelf and the separate dark mat outside the mint cage.",
+    "bridge": "Let’s locate those three items and the litter tray on one plan."
   },
   {
     "id": "pet-room",
     "chapter": 5,
     "time": "12:05–12:30",
-    "kicker": "Case 2 · What stays in place",
-    "title": "Keep the cats’ familiar spots.",
-    "body": "Leave the beds by the TV and sofa and the bowls by the window. Try moving the armchair where the scooping area meets the space people use to get up from the sofa.",
+    "kicker": "Case 2 · Read the existing room",
+    "title": "The tray and bowls share the window side.",
+    "body": "④ The litter tray sits beside the stacked storage boxes. Farther along the window are the bowls. The open middle connects the sofa and the feeding area, so we keep that crossing clear.",
     "frames": [
       {
-        "src": "assets/final/83-model.webp",
-        "label": "Room replica · the armchair and surrounding furniture",
-        "alt": "Room replica · the armchair and surrounding furniture",
-        "model": "assets/scene_00083_00-replica.glb"
-      }
-    ],
-    "talk": "Watch the armchair in the middle as the model turns. We are keeping the tray, beds and bowls where the cats know them. That leaves one decision for the household: how much of the shared floor should go to scooping and how much to moving around the sofa?",
-    "action": "Identify the armchair and sofa as the replica rotates.",
-    "bridge": "Freeze the view and measure the original arrangement."
-  },
-  {
-    "id": "chair-test",
-    "chapter": 5,
-    "time": "12:30–13:45",
-    "kicker": "Case 2 · Original layout",
-    "title": "The original layout leaves more room by the sofa.",
-    "body": "The armchair sits about 88 cm from the litter tray and 112 cm from the sofa. This arrangement is worth keeping if people often pass in front of the sofa.",
-    "frames": [
-      {
-        "src": "assets/final/83-A.webp",
-        "label": "Original · 88 cm to the tray, 112 cm to the sofa",
-        "alt": "Original · 88 cm to the tray, 112 cm to the sofa",
-        "marks": [
+        "src": "assets/final/pet-layout-existing.webp",
+        "label": "Existing · ① Mint cage  ② White carrier  ③ Cat carpet  ④ Litter tray",
+        "alt": "Existing model. The mint cage is left of the TV stand, the white carrier is at the sofa end, the carpet is under the TV, and the tray is by the window storage.",
+        "pins": [
           [
-            72.3,
-            48.1,
-            "88 cm",
-            "green"
+            46.9,
+            30.1,
+            "1"
           ],
           [
-            53.7,
-            64.4,
-            "112 cm",
-            "rust"
-          ]
-        ]
-      }
-    ],
-    "talk": "The green line runs from the armchair to the litter tray. The orange one runs from the same armchair to the sofa. Both show the shortest distance between the outside edges in the model. The original layout gives the sofa side more room. Imagine one person standing up while another walks past with a cup. Keeping that extra width could matter to them. Now change the household priority. Suppose the task they struggle with every day is scooping the litter. Keep your eye on the orange line as we move the chair and give the person at the tray more room.",
-    "action": "Trace the green and orange lines and name the objects at each end.",
-    "bridge": "How much does each side gain or lose?",
-    "question": "Can I make more room for scooping and leave the pet supplies where they are?",
-    "reply": "Try moving the armchair. Compare the space to crouch by the tray with the space to stand up from the sofa."
-  },
-  {
-    "id": "chair-choice",
-    "chapter": 5,
-    "time": "13:45–15:30",
-    "kicker": "Case 2 · Choosing a layout",
-    "title": "Gain 65 cm by the tray. Give up 26 cm by the sofa.",
-    "body": "Move the chair if scooping comes first. Keep its original position if the sofa route is busier. If both sides need space, try relocating the storage box and measure again.",
-    "frames": [
-      {
-        "src": "assets/final/83-A.webp",
-        "label": "Original · 88 cm to the tray, 112 cm to the sofa",
-        "alt": "Original · 88 cm to the tray, 112 cm to the sofa",
-        "marks": [
-          [
-            72.3,
-            48.1,
-            "88 cm",
-            "green"
+            41.3,
+            80,
+            "2"
           ],
           [
-            53.7,
-            64.4,
-            "112 cm",
-            "rust"
+            64.6,
+            30.3,
+            "3"
+          ],
+          [
+            83.9,
+            44,
+            "4"
           ]
         ]
       },
       {
-        "src": "assets/final/83-B.webp",
-        "label": "Chair moved · 153 cm to the tray, 86 cm to the sofa",
-        "alt": "Chair moved · 153 cm to the tray, 86 cm to the sofa",
-        "marks": [
+        "src": "assets/final/zone-2.webp",
+        "label": "Window side · original litter tray beside the boxes",
+        "alt": "Textured scan close-up of the round litter tray and stacked storage boxes."
+      }
+    ],
+    "talk": "The top-down view matches the camera photos. One and two are the cages, three is the carpet under the TV, and four is the tray. Find the bowls farther down that same window wall. This household wants the carpet where a cat can reach it easily, and enough space to clean the tray while someone walks to the sofa. We can reuse spaces at the edges of the room and leave the middle open.",
+    "action": "Trace the route from the left side of the plan to the front of the sofa and the bowls. Then point to the numbered items.",
+    "bridge": "Here is the first arrangement we would try."
+  },
+  {
+    "id": "pet-layout",
+    "chapter": 5,
+    "time": "12:30–13:45",
+    "kicker": "Case 2 · A placement for each item",
+    "title": "Swap the mint cage and tray. Bring the carpet out.",
+    "body": "① Put the mint cage beside the window storage, facing into the room. ② Keep the white carrier at the sofa end. ③ Lay the carpet alongside it, behind the sofa’s front edge. ④ Put the litter tray left of the TV stand.",
+    "frames": [
+      {
+        "src": "assets/final/pet-layout-existing.webp",
+        "label": "Existing · ① Mint cage  ② White carrier  ③ Cat carpet  ④ Litter tray",
+        "alt": "Existing model. The mint cage is left of the TV stand, the white carrier is at the sofa end, the carpet is under the TV, and the tray is by the window storage.",
+        "pins": [
           [
-            66.6,
-            48.5,
-            "153 cm",
-            "green"
+            46.9,
+            30.1,
+            "1"
           ],
           [
-            45,
-            66.7,
-            "86 cm",
-            "rust"
+            41.3,
+            80,
+            "2"
+          ],
+          [
+            64.6,
+            30.3,
+            "3"
+          ],
+          [
+            83.9,
+            44,
+            "4"
+          ]
+        ]
+      },
+      {
+        "src": "assets/final/pet-placement-plan.webp",
+        "label": "Proposed · ① Mint cage  ② White carrier  ③ Cat carpet  ④ Litter tray",
+        "alt": "Proposed model. The mint cage takes the former tray area, the white carrier stays at the sofa, the carpet moves beside it, and the litter tray takes the mint cage’s old spot.",
+        "pins": [
+          [
+            81.7,
+            46.5,
+            "1"
+          ],
+          [
+            41.3,
+            80,
+            "2"
+          ],
+          [
+            32.1,
+            84.6,
+            "3"
+          ],
+          [
+            46.9,
+            31.6,
+            "4"
           ]
         ]
       }
     ],
-    "talk": "The two plans have the same orientation. The tray, bowls, beds and sofa stay put. On the right, the armchair has moved sixty-five centimetres left and twenty-five down on the plan. Look at the green line first. The gap by the tray increases from eighty-eight to one hundred and fifty-three centimetres. The orange gap at the sofa drops from one hundred and twelve to eighty-six. A household can act on this trade-off. Ask one person to scoop while the other gets up and walks past the sofa. If they both have room to move comfortably, keep the new layout. If both sides are busy, another option is to leave the chair in its original place and move the storage box instead. That option needs a new measurement and a check that the box still leaves a clear route to the water bowls.",
-    "action": "Let the audience compare the plans for two seconds before reading the changes.",
-    "bridge": "The last household shares a bedroom and workspace. They want an answer before they buy.",
+    "talk": "Start with the white carrier, number two. It already fits at the end of the sofa, so it stays. Pull the light carpet out from under the TV stand and lay it flat alongside the carrier. Its long edge stays behind the front of the sofa, out of the route across the room. Now follow number one. The mint cage goes by the window storage, roughly where the tray used to be, with its opening toward the room. Number four, the litter tray, goes on the floor to the left of the TV stand, with the dark grid mat flat in front of it. The cage is a different size from the tray, so we used its own footprint in the replica. The bowls and all the human furniture keep their original positions.",
+    "action": "Follow the same four numbers across the plans. Pause on ③ so the audience can see the carpet has left the TV shelf.",
+    "bridge": "Do those positions still leave enough room to get around when the chair moves?",
+    "question": "Where can both cages and the litter tray go without taking over the walkway?",
+    "reply": "Reuse the mint cage’s old spot for the tray. Keep the white carrier by the sofa and bring the carpet out beside it. Leave the centre for walking."
+  },
+  {
+    "id": "pet-routes",
+    "chapter": 5,
+    "time": "13:45–15:30",
+    "kicker": "Case 2 · Check the walking routes",
+    "title": "Can someone reach the sofa and bowls with the chair pulled back?",
+    "body": "The teal band traces a 60 cm test route across the scanned floor, with branches to each pet area. It stays clear when the chair slides 25 cm toward the sofa. Try the household’s usual chair positions and open both cage doors on site.",
+    "frames": [
+      {
+        "src": "assets/final/pet-walking-routes.webp",
+        "label": "Teal · 60 cm walking band     Amber · chair pulled 25 cm toward sofa",
+        "alt": "A walking band branches from the visible left approach to standing positions near the sofa, both cages, litter tray and window bowls. The amber area shows the chair movement tested."
+      },
+      {
+        "src": "assets/final/pet-placement-room.webp",
+        "label": "Proposed room · both cages, carpet and tray",
+        "alt": "Rotating replica of the perimeter layout with both cages, the cat carpet and the litter tray.",
+        "model": "assets/final/pet-placement.glb"
+      }
+    ],
+    "talk": "Read the width of the teal band, not just the white centre line. We tested a sixty-centimetre-wide strip on the visible floor, including its turns. It clears the proposed items, and it also clears the amber area swept by the chair as it moves twenty-five centimetres toward the sofa. The strip ends where someone can stand beside an item. To try this at home, put both cage doors fully open, pull the chair to the position people actually use, carry a full water bowl to the window and crouch beside the tray. The model covers the visible part of the route. The approach beyond the scan and larger chair movements still need a walk-through. If a door or someone scooping blocks the route, revise the pet placement before settling on it.",
+    "action": "Follow the white line from the left to the sofa and bowls. Trace the short branches to both cages and the tray, then point out the amber chair sweep.",
+    "bridge": "The bedroom gives us a different movement to test before buying.",
     "facts": [
       [
-        "Chair to tray",
-        "88 → 153 cm"
+        "Test walking width",
+        "60 cm"
       ],
       [
-        "Chair to sofa",
-        "112 → 86 cm"
+        "Chair pull tested",
+        "25 cm"
       ]
     ]
   },
@@ -495,9 +534,31 @@ const stops = [
         "alt": "First cat · size four essentials together"
       },
       {
-        "src": "assets/final/83-B.webp",
-        "label": "Familiar pet supplies · shift the chair to make room for scooping",
-        "alt": "Familiar pet supplies · shift the chair to make room for scooping"
+        "src": "assets/final/pet-placement-plan.webp",
+        "label": "Living room · place both cages, carpet and litter tray along the edges",
+        "alt": "Proposed model. The mint cage takes the former tray area, the white carrier stays at the sofa, the carpet moves beside it, and the litter tray takes the mint cage’s old spot.",
+        "pins": [
+          [
+            81.7,
+            46.5,
+            "1"
+          ],
+          [
+            41.3,
+            80,
+            "2"
+          ],
+          [
+            32.1,
+            84.6,
+            "3"
+          ],
+          [
+            46.9,
+            31.6,
+            "4"
+          ]
+        ]
       },
       {
         "src": "assets/final/73-B.webp",
@@ -505,7 +566,7 @@ const stops = [
         "alt": "Shared workspace · try 60 × 40 cm at the foot of the bed"
       }
     ],
-    "talk": "The first household leaves with four candidate sizes and places to try them. The second can keep the cats’ familiar spots and see exactly what moving a chair costs at the sofa. The third knows which spot to test before buying a bed. In each case, a resident can start with an ordinary question about life at home and see how a recommendation affects everyone who uses the room. Thank you.",
+    "talk": "The first household leaves with four candidate sizes and places to try them. The second has a spot for each cage, a carpet the cats can reach, and a litter tray they can clean while keeping a route to the sofa and bowls. The third knows which spot to test before buying a bed. In each case, a resident can start with an ordinary question about life at home and see how a recommendation affects everyone who uses the room. Thank you.",
     "action": "Give each household one sentence, then leave the three views up for questions.",
     "bridge": ""
   }

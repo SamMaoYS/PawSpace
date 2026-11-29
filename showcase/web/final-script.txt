@@ -117,55 +117,55 @@ Transition: Our second household already has a cat. Here the decision is what to
 
 ────────────────
 
-11:30–12:05  |  Three cases  |  Case 2 · Living room with cats
+11:30–12:05  |  Three cases  |  Case 2 · The living room today
 
-Where can someone crouch to scoop the litter?
+Two cages, one cat carpet. Where are they now?
 
-On screen: Point to the armchair in the overview and the storage box in the close-up.
+On screen: Show all three original camera views. Point out the light carpet under the shelf and the separate dark mat outside the mint cage.
 
-Look first at the whole room. The cats already have two familiar beds, bowls by the window and a litter tray. Now look at the close-up. The storage box sits right beside the tray. A person needs space to crouch, turn and lift a bag. Moving the tray would change the cats’ routine. The household wants to see whether rearranging the seating can solve the problem.
+Here are the actual objects before we change anything. Look at the round entrance in the mint cage beside the TV. The second cage is the smaller white carrier with a handle, beside the sofa. In the third image, follow the legs of the TV stand down to the floor. That light padded piece is the cat carpet. Someone has to reach under the shelf to lift it out. The dark grid by the mint cage entrance is a separate mat.
 
-Transition: If the tray stays, what can move?
-
-────────────────
-
-12:05–12:30  |  Three cases  |  Case 2 · What stays in place
-
-Keep the cats’ familiar spots.
-
-On screen: Identify the armchair and sofa as the replica rotates.
-
-Watch the armchair in the middle as the model turns. We are keeping the tray, beds and bowls where the cats know them. That leaves one decision for the household: how much of the shared floor should go to scooping and how much to moving around the sofa?
-
-Transition: Freeze the view and measure the original arrangement.
+Transition: Let’s locate those three items and the litter tray on one plan.
 
 ────────────────
 
-12:30–13:45  |  Three cases  |  Case 2 · Original layout
+12:05–12:30  |  Three cases  |  Case 2 · Read the existing room
 
-The original layout leaves more room by the sofa.
+The tray and bowls share the window side.
 
-On screen: Trace the green and orange lines and name the objects at each end.
+On screen: Trace the route from the left side of the plan to the front of the sofa and the bowls. Then point to the numbered items.
 
-Resident: “Can I make more room for scooping and leave the pet supplies where they are?”
+The top-down view matches the camera photos. One and two are the cages, three is the carpet under the TV, and four is the tray. Find the bowls farther down that same window wall. This household wants the carpet where a cat can reach it easily, and enough space to clean the tray while someone walks to the sofa. We can reuse spaces at the edges of the room and leave the middle open.
 
-Example AI reply: “Try moving the armchair. Compare the space to crouch by the tray with the space to stand up from the sofa.”
-
-The green line runs from the armchair to the litter tray. The orange one runs from the same armchair to the sofa. Both show the shortest distance between the outside edges in the model. The original layout gives the sofa side more room. Imagine one person standing up while another walks past with a cup. Keeping that extra width could matter to them. Now change the household priority. Suppose the task they struggle with every day is scooping the litter. Keep your eye on the orange line as we move the chair and give the person at the tray more room.
-
-Transition: How much does each side gain or lose?
+Transition: Here is the first arrangement we would try.
 
 ────────────────
 
-13:45–15:30  |  Three cases  |  Case 2 · Choosing a layout
+12:30–13:45  |  Three cases  |  Case 2 · A placement for each item
 
-Gain 65 cm by the tray. Give up 26 cm by the sofa.
+Swap the mint cage and tray. Bring the carpet out.
 
-On screen: Let the audience compare the plans for two seconds before reading the changes.
+On screen: Follow the same four numbers across the plans. Pause on ③ so the audience can see the carpet has left the TV shelf.
 
-The two plans have the same orientation. The tray, bowls, beds and sofa stay put. On the right, the armchair has moved sixty-five centimetres left and twenty-five down on the plan. Look at the green line first. The gap by the tray increases from eighty-eight to one hundred and fifty-three centimetres. The orange gap at the sofa drops from one hundred and twelve to eighty-six. A household can act on this trade-off. Ask one person to scoop while the other gets up and walks past the sofa. If they both have room to move comfortably, keep the new layout. If both sides are busy, another option is to leave the chair in its original place and move the storage box instead. That option needs a new measurement and a check that the box still leaves a clear route to the water bowls.
+Resident: “Where can both cages and the litter tray go without taking over the walkway?”
 
-Transition: The last household shares a bedroom and workspace. They want an answer before they buy.
+Example AI reply: “Reuse the mint cage’s old spot for the tray. Keep the white carrier by the sofa and bring the carpet out beside it. Leave the centre for walking.”
+
+Start with the white carrier, number two. It already fits at the end of the sofa, so it stays. Pull the light carpet out from under the TV stand and lay it flat alongside the carrier. Its long edge stays behind the front of the sofa, out of the route across the room. Now follow number one. The mint cage goes by the window storage, roughly where the tray used to be, with its opening toward the room. Number four, the litter tray, goes on the floor to the left of the TV stand, with the dark grid mat flat in front of it. The cage is a different size from the tray, so we used its own footprint in the replica. The bowls and all the human furniture keep their original positions.
+
+Transition: Do those positions still leave enough room to get around when the chair moves?
+
+────────────────
+
+13:45–15:30  |  Three cases  |  Case 2 · Check the walking routes
+
+Can someone reach the sofa and bowls with the chair pulled back?
+
+On screen: Follow the white line from the left to the sofa and bowls. Trace the short branches to both cages and the tray, then point out the amber chair sweep.
+
+Read the width of the teal band, not just the white centre line. We tested a sixty-centimetre-wide strip on the visible floor, including its turns. It clears the proposed items, and it also clears the amber area swept by the chair as it moves twenty-five centimetres toward the sofa. The strip ends where someone can stand beside an item. To try this at home, put both cage doors fully open, pull the chair to the position people actually use, carry a full water bowl to the window and crouch beside the tray. The model covers the visible part of the route. The approach beyond the scan and larger chair movements still need a walk-through. If a door or someone scooping blocks the route, revise the pet placement before settling on it.
+
+Transition: The bedroom gives us a different movement to test before buying.
 
 ────────────────
 
@@ -219,13 +219,13 @@ What size? Which spot? What should we try first?
 
 On screen: Give each household one sentence, then leave the three views up for questions.
 
-The first household leaves with four candidate sizes and places to try them. The second can keep the cats’ familiar spots and see exactly what moving a chair costs at the sofa. The third knows which spot to test before buying a bed. In each case, a resident can start with an ordinary question about life at home and see how a recommendation affects everyone who uses the room. Thank you.
+The first household leaves with four candidate sizes and places to try them. The second has a spot for each cage, a carpet the cats can reach, and a litter tray they can clean while keeping a route to the sofa and bowls. The third knows which spot to test before buying a bed. In each case, a resident can start with an ordinary question about life at home and see how a recommendation affects everyone who uses the room. Thank you.
 
 ────────────────
 
 Rehearsal check
 
-Ask someone new to the project to watch. After each case, ask, “What should this household try first, and why?” Listen for one product footprint in the first case, the trade-off between scooping and standing up in the second, and a placement plus a physical check in the third. If the listener remembers just a number, point out what lies at both ends of the measurement.
+Ask someone new to the project to watch. After each case, ask, “What should this household try first, and why?” Listen for one product footprint in the first case, the positions of both cages, the carpet and the tray plus the walking route in the second, and a placement plus a physical check in the third. If the listener remembers just a number, point out what lies at both ends of the measurement.
 
 Allow two and a half minutes for the product comparison, including the PawSpace response. Give each competing product one sentence and leave time to show how PawSpace answers the resident’s question.
 
