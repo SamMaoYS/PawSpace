@@ -1,0 +1,28 @@
+"""Shared plan camera for the MultiScan 83 baseline and the demo renders."""
+
+import math
+
+CENTER = (-0.28, 0.48)  # In metres along/across the TV wall.
+WIDTH = 5.75
+MOVE = (-0.65, -0.25)  # Proposed chair offset in wall-local metres.
+
+
+def wall_angle(objects):
+    axis = next(o["obb"]["normalizedAxes"] for o in objects if o["label"] == "wall.1")
+    return math.atan2(axis[1], axis[0])
+
+
+def world(uv, angle):
+    u, v = uv
+    return (
+        u * math.cos(angle) - v * math.sin(angle),
+        u * math.sin(angle) + v * math.cos(angle),
+    )
+
+
+def align_camera(camera, objects):
+    angle = wall_angle(objects)
+    camera.location = (*world(CENTER, angle), 10)
+    camera.rotation_euler = (0, 0, angle)
+    camera.data.type = "ORTHO"
+    camera.data.ortho_scale = WIDTH

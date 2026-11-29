@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#20483d">
+  <title>PawSpace · Final 展示</title>
+  <link rel="icon" href="paw.png"><link rel="stylesheet" href="final.css">
+  <script type="module" src="assets/model-viewer.min.js"></script>
+  <script defer src="final-content.js"></script><script defer src="final.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="index.html"><img src="paw.png" alt="">PawSpace</a><span class="course">FINAL PRESENTATION</span><div class="header-actions"><a href="final-script.txt" download>下载讲稿</a><button id="notes-toggle" aria-expanded="false" aria-controls="notes">讲者提示</button></div></header>
+  <nav id="chapters" aria-label="展示章节"></nav>
+  <main>
+    <article>
+      <div class="copy"><p id="eyebrow"></p><h1 id="title"></h1><p id="body"></p><dl id="metrics"></dl><p id="evidence"></p></div>
+      <section class="visual" aria-label="演示画面"><div id="media"></div><div id="dialogue"></div></section>
+    </article>
+    <aside id="notes" hidden><p id="cue"></p><p id="talk"></p><p id="bridge"></p></aside>
+  </main>
+  <footer><button id="prev" type="button">← 上一页</button><span id="status" role="status"></span><button id="next" type="button">下一页 →</button></footer>
+  <div class="credit-link"><a href="credits.html">素材署名</a></div>
+</body></html>
