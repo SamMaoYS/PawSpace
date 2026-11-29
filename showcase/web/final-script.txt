@@ -1,7 +1,7 @@
 PawSpace | 20-minute final presentation
 Use the right arrow or Next to advance. Each slide opens in its planned view. Videos play muted. Times are rehearsal targets.
 
-00:00–01:30  |  User research  |  Designing for life with a pet
+00:00–01:00  |  User research  |  Designing for life with a pet
 
 Bringing home a cat. Where do four new things go?
 
@@ -13,7 +13,7 @@ Transition: What help can a household already get before buying?
 
 ────────────────
 
-01:30–02:45  |  Competing tools  |  One purchase, three tools
+01:00–02:00  |  Competing tools  |  One purchase, three tools
 
 What can I learn before I buy a cat bed?
 
@@ -25,7 +25,7 @@ Transition: Here is how that question plays out in PawSpace.
 
 ────────────────
 
-02:45–04:00  |  Competing tools  |  PawSpace in use
+02:00–03:00  |  Competing tools  |  PawSpace in use
 
 “We both need desk space. What size cat bed should we try?”
 
@@ -41,7 +41,7 @@ Transition: First we need to know where the furniture is and how much floor it o
 
 ────────────────
 
-04:00–05:20  |  Room capture  |  Capture · the resident’s part
+03:00–04:00  |  Room capture  |  Capture · the resident’s part
 
 Walk around the room with an iPad.
 
@@ -53,7 +53,7 @@ Transition: Now we can bring those separate observations into one measured space
 
 ────────────────
 
-05:20–06:35  |  3D reconstruction  |  Reconstruction · recovering scale
+04:00–05:00  |  3D reconstruction  |  Reconstruction · recovering scale
 
 Turn many views into one measured room.
 
@@ -65,19 +65,55 @@ Transition: To try a different layout, we also need to move furniture independen
 
 ────────────────
 
-06:35–08:00  |  CAD replica  |  Scan to CAD · Our living room
+05:00–05:32  |  CAD replica  |  CAD replica · Scan + CAD
 
-Where should the cat bed go?
+What can we change after a scan?
 
-On screen: Start on Scan + CAD. At 0:30 select A · Sofa centre. At 0:50 select B · Window end and point to the door frame.
+Recording 0:00–0:32 — Hold the matching room views. The narration identifies the sofa, doorway and peninsula.
 
-Look at the sofa on the right in both views. Depth fusion captures its surface. For layout planning, we want a sofa we can select and move. In our two MultiScan cases, a script reads the furniture labels and builds each piece at the recorded size, position and angle. Here’s what an editable layout lets us test in our own living room.
+Both views show the living room we scanned. Start with the sofa on the right. In the scan, you can even see a bag on the seat. Now look at the same spot in the replica. The doorway and kitchen peninsula are still in place. That gives us a reference for planning: we can change one object and see what that change means for the rest of the room.
 
-The dashed line marks a fifty-by-forty-centimetre cat bed. It fits in front of the sofa, but where would you put your feet when you stand up?
+────────────────
 
-Watch the bed as I switch to B. We’ve moved it sixty centimetres towards the window. The middle is clear now, but the bed’s outline comes within about eighteen centimetres of the fixed door frame. Before buying, we’d tape out that footprint at home and open the door all the way.
+05:32–06:12  |  CAD replica  |  CAD replica · Editable objects
 
-Transition: One scan let us compare two options. Now let’s use the same room to plan for all four pet supplies.
+How does a chair become editable?
+
+Recording 0:32–1:12 — Cut to the MultiScan bedroom and its isolated chair. Keep both in frame through the explanation of the object bounds.
+
+This bedroom shows how we generate editable furniture in our two MultiScan cases. The dataset supplies a label and a three-dimensional box for each annotated item. For a chair, the box tells our Blender script where the chair is, how wide and tall it is, and which way it faces. The script uses those values to build a chair and group its parts. The chair on the right is isolated from this very scene. Moving it leaves the desk and floor in place.
+
+────────────────
+
+06:12–06:46  |  CAD replica  |  CAD replica · Layout A
+
+A cat bed fits in front of the sofa.
+
+Recording 1:12–1:46 — Cut back to the living room. Hold on the green footprint and its size label.
+
+Back in our own living room, suppose the household wants a cat bed near the sofa. The green dashed line marks the outside dimensions, fifty by forty centimetres. In layout A, the bed sits directly in front of the gap between the two cushions. There is enough floor for it. Now picture someone leaning forward to stand up. Their feet need some of the same space the bed occupies.
+
+────────────────
+
+06:46–07:22  |  CAD replica  |  CAD replica · Layout B
+
+Move the same bed 60 cm.
+
+Recording 1:46–2:22 — Cut directly from A to B so the camera stays fixed as the bed changes position.
+
+Now the bed has shifted sixty centimetres towards the window. The sofa, the camera angle and the size of the bed are exactly the same. The open patch in front of the cushions is easy to see because only one thing moved. But follow the dashed outline towards the door. We have gained room for someone to stand up, and brought the bed closer to the doorway. That trade-off is what the two layouts reveal.
+
+────────────────
+
+07:22–08:00  |  CAD replica  |  CAD replica · Check the door
+
+What does an 18 cm gap tell us?
+
+Recording 2:22–3:00 — Show the endpoints of the measurement. Hold the close-up for the hand-off at 3:00.
+
+This line runs from the corner of the footprint to the fixed door frame, about eighteen centimetres. The door swings through an arc, so that distance alone cannot tell us whether it clears the bed. At home, the resident can tape the outline on the floor, open the door fully, and stand up from the sofa. One scan has narrowed the decision to a size, a position and a specific check.
+
+Transition: Next, we use this room to plan for all four pet supplies.
 
 ────────────────
 
@@ -231,6 +267,6 @@ Rehearsal check
 
 Ask someone new to the project to watch. After each case, ask, “What should this household try first, and why?” Listen for one product footprint in the first case, the positions of both cages, the carpet and the tray plus the walking route in the second, and a placement plus a physical check in the third. If the listener remembers just a number, point out what lies at both ends of the measurement.
 
-Allow two and a half minutes for the product comparison, including the PawSpace response. Give each competing product one sentence and leave time to show how PawSpace answers the resident’s question.
+Allow two minutes for the product comparison, including the PawSpace response. Give each competing product one sentence and leave time to show how PawSpace answers the resident’s question.
 
-Aim to reach the first case at 8:00, the second at 11:30 and the third at 15:30. If time is short, shorten the description of the camera path and modelling process so each household still gets its recommendation and on-site check.
+Start the three-minute CAD recording at 5:00. Its five visual cues are relative to the start of the clip. Record the narration against the silent visuals and hand off to the first case at 8:00. Aim to reach the second case at 11:30 and the third at 15:30.

@@ -29,7 +29,7 @@ const stops = [
   {
     "id": "research",
     "chapter": 0,
-    "time": "00:00–01:30",
+    "time": "00:00–01:00",
     "kicker": "Designing for life with a pet",
     "title": "Bringing home a cat. Where do four new things go?",
     "body": "People take off shoes at the door, carry food past the kitchen peninsula, and get up from the sofa. A cat bed, litter tray, bowl mat and food bin all need a share of that same floor.",
@@ -48,7 +48,7 @@ const stops = [
   {
     "id": "market",
     "chapter": 1,
-    "time": "01:30–02:45",
+    "time": "01:00–02:00",
     "kicker": "One purchase, three tools",
     "title": "What can I learn before I buy a cat bed?",
     "body": "IKEA shows how a product looks at home. Planner 5D lets me try furniture layouts. magicplan gives me a measured plan of the room.",
@@ -61,7 +61,7 @@ const stops = [
   {
     "id": "market-answer",
     "chapter": 1,
-    "time": "02:45–04:00",
+    "time": "02:00–03:00",
     "kicker": "PawSpace in use",
     "title": "“We both need desk space. What size cat bed should we try?”",
     "body": "A resident describes a routine they want to keep. PawSpace uses the room layout to suggest a placement and the outside dimensions to shop for.",
@@ -102,7 +102,7 @@ const stops = [
   {
     "id": "capture",
     "chapter": 2,
-    "time": "04:00–05:20",
+    "time": "03:00–04:00",
     "kicker": "Capture · the resident’s part",
     "title": "Walk around the room with an iPad.",
     "body": "The app records colour images, LiDAR depth and camera pose together as the resident moves past the doorway, sofa and kitchen peninsula.",
@@ -118,7 +118,7 @@ const stops = [
   {
     "id": "reconstruction",
     "chapter": 3,
-    "time": "05:20–06:35",
+    "time": "04:00–05:00",
     "kicker": "Reconstruction · recovering scale",
     "title": "Turn many views into one measured room.",
     "body": "We align the depth frames using camera pose and fuse them into a mesh at real-world scale. The door frame and furniture edges share the same coordinates.",
@@ -134,52 +134,107 @@ const stops = [
   {
     "id": "replica",
     "chapter": 4,
-    "time": "06:35–08:00",
-    "kicker": "Scan to CAD · Our living room",
-    "title": "Where should the cat bed go?",
-    "body": "PawSpace fuses LiDAR depth frames into a room mesh at real scale. In our two MultiScan cases, a script generates editable furniture from each labelled object’s size, position and orientation.",
-    "views": [
+    "time": "05:00–05:32",
+    "tab": "Scan + CAD",
+    "kicker": "CAD replica · Scan + CAD",
+    "title": "What can we change after a scan?",
+    "body": "Depth fusion recovers the room at real scale. The editable replica represents the sofa, doorway and peninsula individually.",
+    "frames": [
       {
-        "button": "Scan + CAD",
-        "heading": "Find the same sofa",
-        "detail": "These views show our own scanned living room. Find the sofa on the right, then select A and B to try two positions for a cat bed.",
-        "frames": [
-          {
-            "src": "assets/overview.jpg",
-            "label": "On-site scan · captured surfaces",
-            "alt": "Textured scan of our living room, with the entrance on the left, peninsula in the middle and sofa on the right."
-          },
-          {
-            "src": "assets/design-views/overview.jpg",
-            "label": "Blender replica · editable objects",
-            "alt": "Matching CAD view with the same entrance, peninsula and sofa rebuilt in place."
-          }
-        ]
+        "src": "assets/overview.jpg",
+        "label": "LiDAR scan · captured surfaces",
+        "alt": "Textured scan with a doorway on the left, a kitchen peninsula in the middle and a sofa on the right."
       },
       {
-        "button": "A · Sofa centre",
-        "heading": "50 × 40 cm",
-        "detail": "The dashed line marks the bed’s outer footprint. In front of the middle of the sofa, it takes up space where people put their feet.",
-        "frames": [{
-          "src": "assets/final/replica-bed-centre.webp",
-          "label": "A · Cat bed in front of the two seat cushions",
-          "alt": "Close-up of the CAD sofa. The green cat bed and its dashed outline sit in front of the gap between the cushions."
-        }]
-      },
-      {
-        "button": "B · Window end",
-        "heading": "≈ 18 cm to the door frame",
-        "detail": "The centre is free for someone to stand up. The bed is now close to the fixed door frame. Tape the outline on the floor and try the full door swing.",
-        "frames": [{
-          "src": "assets/final/replica-bed-window.webp",
-          "label": "B · Same footprint, moved 60 cm towards the window",
-          "alt": "Same camera and furniture as A. The cat bed now sits near the window-side arm, beside the interior door."
-        }]
+        "src": "assets/design-views/overview.jpg",
+        "label": "Editable replica · same viewpoint",
+        "alt": "Matching view of the doorway, kitchen peninsula and sofa as separate modelled objects."
       }
     ],
-    "talk": "Look at the sofa on the right in both views. Depth fusion captures its surface. For layout planning, we want a sofa we can select and move. In our two MultiScan cases, a script reads the furniture labels and builds each piece at the recorded size, position and angle. Here’s what an editable layout lets us test in our own living room.\n\nThe dashed line marks a fifty-by-forty-centimetre cat bed. It fits in front of the sofa, but where would you put your feet when you stand up?\n\nWatch the bed as I switch to B. We’ve moved it sixty centimetres towards the window. The middle is clear now, but the bed’s outline comes within about eighteen centimetres of the fixed door frame. Before buying, we’d tape out that footprint at home and open the door all the way.",
-    "action": "Start on Scan + CAD. At 0:30 select A · Sofa centre. At 0:50 select B · Window end and point to the door frame.",
-    "bridge": "One scan let us compare two options. Now let’s use the same room to plan for all four pet supplies."
+    "talk": "Both views show the living room we scanned. Start with the sofa on the right. In the scan, you can even see a bag on the seat. Now look at the same spot in the replica. The doorway and kitchen peninsula are still in place. That gives us a reference for planning: we can change one object and see what that change means for the rest of the room.",
+    "action": "Hold the matching room views. The narration identifies the sofa, doorway and peninsula.",
+    "bridge": ""
+  },
+  {
+    "id": "replica-objects",
+    "chapter": 4,
+    "time": "05:32–06:12",
+    "tab": "Editable objects",
+    "kicker": "CAD replica · Editable objects",
+    "title": "How does a chair become editable?",
+    "body": "In our two MultiScan cases, a Blender script reads each labelled object’s size, centre and orientation. It uses those values to generate and place the furniture.",
+    "frames": [
+      {
+        "src": "assets/final/73-model.webp",
+        "label": "MultiScan bedroom · two desk chairs",
+        "alt": "Overhead replica of the bedroom with two chairs beside the desks."
+      },
+      {
+        "src": "assets/final/replica-chair.webp",
+        "label": "Chair 35 · annotated footprint ≈ 77 × 68 cm",
+        "alt": "An isolated office chair from the generated bedroom scene, showing its seat, back and base."
+      }
+    ],
+    "talk": "This bedroom shows how we generate editable furniture in our two MultiScan cases. The dataset supplies a label and a three-dimensional box for each annotated item. For a chair, the box tells our Blender script where the chair is, how wide and tall it is, and which way it faces. The script uses those values to build a chair and group its parts. The chair on the right is isolated from this very scene. Moving it leaves the desk and floor in place.",
+    "action": "Cut to the MultiScan bedroom and its isolated chair. Keep both in frame through the explanation of the object bounds.",
+    "bridge": ""
+  },
+  {
+    "id": "replica-centre",
+    "chapter": 4,
+    "time": "06:12–06:46",
+    "tab": "Layout A",
+    "kicker": "CAD replica · Layout A",
+    "title": "A cat bed fits in front of the sofa.",
+    "body": "Layout A puts the bed in the space between the two seats. That is also where someone puts their feet to stand up.",
+    "frames": [
+      {
+        "src": "assets/final/replica-bed-centre.webp",
+        "label": "Layout A · centred between the two cushions",
+        "alt": "A green cat bed in front of the centre of the sofa, with a dashed 50 by 40 centimetre footprint."
+      }
+    ],
+    "talk": "Back in our own living room, suppose the household wants a cat bed near the sofa. The green dashed line marks the outside dimensions, fifty by forty centimetres. In layout A, the bed sits directly in front of the gap between the two cushions. There is enough floor for it. Now picture someone leaning forward to stand up. Their feet need some of the same space the bed occupies.",
+    "action": "Cut back to the living room. Hold on the green footprint and its size label.",
+    "bridge": ""
+  },
+  {
+    "id": "replica-window",
+    "chapter": 4,
+    "time": "06:46–07:22",
+    "tab": "Layout B",
+    "kicker": "CAD replica · Layout B",
+    "title": "Move the same bed 60 cm.",
+    "body": "Layout B shifts the bed towards the window-side arm. The floor in front of the middle seats opens up. The nearest constraint is now the door frame.",
+    "frames": [
+      {
+        "src": "assets/final/replica-bed-window.webp",
+        "label": "Layout B · same camera, same bed",
+        "alt": "The bed now sits by the window-side sofa arm, with a dimension line to the fixed door frame."
+      }
+    ],
+    "talk": "Now the bed has shifted sixty centimetres towards the window. The sofa, the camera angle and the size of the bed are exactly the same. The open patch in front of the cushions is easy to see because only one thing moved. But follow the dashed outline towards the door. We have gained room for someone to stand up, and brought the bed closer to the doorway. That trade-off is what the two layouts reveal.",
+    "action": "Cut directly from A to B so the camera stays fixed as the bed changes position.",
+    "bridge": ""
+  },
+  {
+    "id": "replica-check",
+    "chapter": 4,
+    "time": "07:22–08:00",
+    "tab": "Check the door",
+    "kicker": "CAD replica · Check the door",
+    "title": "What does an 18 cm gap tell us?",
+    "body": "The line ends at the fixed door frame. Before buying, mark the footprint with tape, open the door fully and try standing up from the sofa.",
+    "frames": [
+      {
+        "src": "assets/showcase/measure-door.jpg",
+        "label": "Model check · footprint corner to fixed door frame",
+        "alt": "Top-down detail with a 0.18 metre line between the dashed footprint and the fixed door frame."
+      }
+    ],
+    "talk": "This line runs from the corner of the footprint to the fixed door frame, about eighteen centimetres. The door swings through an arc, so that distance alone cannot tell us whether it clears the bed. At home, the resident can tape the outline on the floor, open the door fully, and stand up from the sofa. One scan has narrowed the decision to a size, a position and a specific check.",
+    "action": "Show the endpoints of the measurement. Hold the close-up for the hand-off at 3:00.",
+    "bridge": "Next, we use this room to plan for all four pet supplies."
   },
   {
     "id": "first-home",

@@ -68,41 +68,11 @@ function productCard(product) {
   card.append(field, caption);
   return card;
 }
-function showReplica(media, views) {
-  const controls = make('div');
-  controls.className = 'replica-controls';
-  controls.setAttribute('role', 'group');
-  controls.setAttribute('aria-label', 'Compare the scan and two cat bed placements');
-  const frames = make('div');
-  frames.id = 'replica-frames';
-  const reading = el('replica-reading');
-  function select(index) {
-    const view = views[index];
-    Array.from(controls.children).forEach((button, i) => {
-      button.setAttribute('aria-pressed', String(i === index));
-    });
-    frames.className = 'frames count-' + view.frames.length;
-    frames.replaceChildren(...view.frames.map(figure));
-    reading.replaceChildren(make('h2', view.heading), make('p', view.detail));
-  }
-  views.forEach((view, i) => {
-    const button = make('button', view.button);
-    button.type = 'button';
-    button.setAttribute('aria-controls', 'replica-frames replica-reading');
-    button.onclick = () => select(i);
-    controls.append(button);
-  });
-  media.append(controls, frames);
-  select(0);
-}
 function showVisual(step) {
   const media = el('media');
   media.replaceChildren();
   media.className = '';
-  el('replica-reading').hidden = !step.views;
-  if (step.views) {
-    showReplica(media, step.views);
-  } else if (step.video) {
+  if (step.video) {
     const video = make('video');
     video.muted = true;
     video.autoplay = true;
@@ -144,6 +114,16 @@ function draw() {
   el('evidence').replaceChildren();
   if (s.note) el('evidence').append(link(s.note, 'index.html#full-survey'));
   if (s.kind === 'market') el('evidence').textContent = 'US pricing in USD · checked November 29, 2026';
+  const cadNav = el('cad-views');
+  cadNav.hidden = !s.tab;
+  if (s.tab) {
+    cadNav.replaceChildren(...stops.filter(stop => stop.tab).map(stop => {
+      const a = link(stop.tab, '#' + stop.id);
+      if (stop === s) a.setAttribute('aria-current', 'step');
+      return a;
+    }));
+    el('evidence').append(link('Play recording visuals · 3:00 · silent', 'assets/final/cad-walkthrough.mp4'));
+  }
   el('metrics').replaceChildren();
   for (const [label, value] of s.facts || []) {
     const item = make('div');
