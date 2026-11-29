@@ -13,31 +13,31 @@ Transition: What help can a household already get before buying?
 
 ────────────────
 
-01:00–02:00  |  Competing tools  |  One purchase, three tools
+01:00–02:00  |  Competing tools  |  Part 2 · Competing tools & positioning
 
-What can I learn before I buy a cat bed?
+Three room tools, one gap for pet homes.
 
-On screen: Point to each official product image and describe what a resident takes away.
+On screen: Sweep across IKEA Kreativ, Planner 5D and magicplan, pause on the 'Not supported' row, then point to the green PawSpace column.
 
-On the left, IKEA Kreativ lets me see catalogue furniture in my space. I would use it if I wanted to know how an IKEA piece looked next to the bed. In the middle is the starting screen for a Planner 5D project. I can build a layout, and the Premium plan includes item resizing and AI design tools. On the right, magicplan turns site measurements into a floor plan I can share. The prices use different units, so read each price beside the job it buys. Now imagine my partner looking over my shoulder and asking a very practical question. Tomorrow morning, will both of us still be able to use our desks?
+Before building PawSpace, we compared three popular room tools. All prices here are US prices in US dollars, checked on November 29, 2026. First is IKEA Kreativ. It is free and scans with LiDAR, but it clears your room to sell IKEA furniture. You cannot test your own litter tray or food bin. Second is Planner 5D. It is great for general 2D and 3D room design, but it uses subscriptions and AI credits—Premium is 19.99 a month or 59.99 a year, scanning costs credits, and custom 3D uploads need the 49.99 Pro plan. Third is magicplan. It gives accurate measurements, but after two free projects it targets B2B teams at 250 to 400 dollars a month, or 12.99 a month solo. More importantly, look at the bottom row: none of these tools checks pet supplies, door swings, or daily walking paths. That is PawSpace’s entry point. We keep your real furniture in true meters, run locally for privacy, and focus directly on pet sizes and walking routes.
 
-Transition: Here is how that question plays out in PawSpace.
+Transition: Let’s see how PawSpace answers a real pet question.
 
 ────────────────
 
-02:00–03:00  |  Competing tools  |  PawSpace in use
+02:00–03:00  |  Competing tools  |  PawSpace in use · Positioning example
 
 “We both need desk space. What size cat bed should we try?”
 
-On screen: Point to the green footprint, then to the nearest chair in both views.
+On screen: Point to the 29 cm gap on the left, then the 101 cm gap on the right.
 
 Resident: “Both spots look empty. Which one should we try first?”
 
 Example AI reply: “Try a 60 × 40 cm footprint at the foot of the bed. That leaves about 72 cm more space to the nearest chair. Pull both chairs back as you normally would.”
 
-The resident has already told us what matters: two people need to get up from their desks, and the cat bed can move. Look at the green rectangle. It is the same size in both plans, but the nearest chair is much farther away on the right. That gives the resident a product size to look for, a place to try it and a reason for the choice. They can ask in everyday language without drawing a floor plan or learning CAD. We prepared this example exchange from the case measurements. Later we will return to this bedroom and see what happens if keeping the path past the bed matters more.
+Here is a quick example of PawSpace in action. Two people share this bedroom with two desks, and they want to add a cat bed. Look at the green rectangle—it is the same 60 by 40 centimetre bed in both views. On the left, beside the bed, the nearest desk chair is only 29 centimetres away. When someone stands up, the chair hits the bed. On the right, at the foot of the bed, the nearest chair is 101 centimetres away—that is 72 centimetres more room. So before buying anything, the user gets three clear answers: what size to buy, where to put it, and what to check at home—without learning CAD. Next, my teammate will show how we capture the real room.
 
-Transition: First we need to know where the furniture is and how much floor it occupies.
+Transition: First we need to capture the real furniture and floor space.
 
 ────────────────
 

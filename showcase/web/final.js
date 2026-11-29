@@ -54,19 +54,106 @@ function figure(frame) {
   fig.append(field, make('figcaption', frame.label));
   return fig;
 }
-function productCard(product) {
-  const card = make('figure');
-  const field = make('div');
-  field.className = 'product-image';
-  field.append(photo(product.img, product.name + ' product image'));
-  const caption = make('figcaption');
-  caption.append(make('strong', product.name), make('p', product.label), make('small', product.price));
-  const sources = make('div');
-  sources.className = 'sources';
-  sources.append(link('Image source', product.credit), link('Features and pricing', product.url));
-  caption.append(sources);
-  card.append(field, caption);
-  return card;
+function extLink(label, href) {
+  const a = link(label, href);
+  if (/^https?:/.test(href)) {
+    a.target = '_blank';
+    a.rel = 'noreferrer';
+  }
+  return a;
+}
+function marketTable() {
+  const wrap = make('div');
+  wrap.className = 'market-wrap';
+
+  const metaBar = make('div');
+  metaBar.className = 'market-meta';
+  for (const [k, v] of [['Pricing region', 'United States (USD)'], ['Checked', 'November 29, 2026'], ['Scope', '4 tools · 4 criteria']]) {
+    const pill = make('span');
+    pill.className = 'meta-pill';
+    pill.append(make('span', k + ': '), make('strong', v));
+    metaBar.append(pill);
+  }
+
+  const scroll = make('div');
+  scroll.className = 'market-scroll';
+
+  const table = make('table');
+  table.className = 'market-table';
+  table.setAttribute('aria-label', 'Comparison of IKEA Kreativ, Planner 5D, magicplan and PawSpace');
+
+  const thead = make('thead');
+  const hrow = make('tr');
+  const corner = make('th', 'Dimension');
+  corner.scope = 'col';
+  corner.className = 'dim-col';
+  hrow.append(corner);
+
+  for (const p of products) {
+    const th = make('th');
+    th.scope = 'col';
+    if (p.isOurs) th.className = 'ours';
+    const thumb = make('div');
+    thumb.className = p.isOurs ? 'market-thumb is-logo' : 'market-thumb';
+    thumb.append(photo(p.img, p.name + ' visual'));
+    const title = make('strong', p.name);
+    const tag = make('span', p.tag || '');
+    tag.className = 'market-tag';
+    th.append(thumb, title, tag);
+    hrow.append(th);
+  }
+  thead.append(hrow);
+
+  const tbody = make('tbody');
+  const dims = [
+    ['Pricing\n(US, USD)', 'pricing'],
+    ['Room\nscanning', 'scanning'],
+    ['Spatial\nediting', 'editing'],
+    ['Pet layout\n& routes', 'petCheck'],
+    ['Sources', 'sources']
+  ];
+
+  for (const [label, key] of dims) {
+    const tr = make('tr');
+    if (key === 'sources') tr.className = 'source-row';
+    const th = make('th');
+    th.scope = 'row';
+    th.textContent = label;
+    tr.append(th);
+
+    for (const p of products) {
+      const td = make('td');
+      if (p.isOurs) td.className = 'ours';
+      if (key === 'petCheck') {
+        const badge = make('span', p.petBadge);
+        badge.className = p.petStatus === 'yes' ? 'status-pill yes' : 'status-pill no';
+        td.append(badge, make('p', p.petCheck));
+      } else if (key === 'sources') {
+        const links = make('div');
+        links.className = 'table-sources';
+        links.append(extLink(p.urlLabel || 'Pricing & info', p.url), extLink(p.creditLabel || 'Image source', p.credit));
+        td.append(links);
+      } else if (Array.isArray(p[key])) {
+        const [lead, rest] = p[key];
+        const strong = make('strong', lead);
+        strong.className = 'cell-lead';
+        td.append(strong, document.createTextNode(rest));
+      } else {
+        td.textContent = p[key];
+      }
+      tr.append(td);
+    }
+    tbody.append(tr);
+  }
+
+  table.append(thead, tbody);
+  scroll.append(table);
+
+  const foot = make('p', 'Sources: Official US websites & US App Store (checked November 29, 2026). Based on published docs & our live cases; no cross-tool speed/accuracy benchmark yet. *Dual models, 4-zone sizing & route checks are live; automated door alerts & plain-language AI prompts are next phase.');
+  foot.className = 'market-note';
+
+  wrap.append(metaBar, scroll, foot);
+  return wrap;
 }
 function showVisual(step) {
   const media = el('media');
@@ -83,8 +170,8 @@ function showVisual(step) {
     media.append(video);
     video.play().catch(() => { if (video.isConnected) video.controls = true; });
   } else if (step.kind === 'market') {
-    media.className = 'products';
-    media.append(...products.map(productCard));
+    media.className = 'market-stage';
+    media.append(marketTable());
   } else {
     media.className = 'frames count-' + step.frames.length;
     media.append(...step.frames.map(figure));
@@ -97,6 +184,19 @@ function showVisual(step) {
       line.append(make('strong', label), make('span', text));
       dialogue.append(line);
     }
+  }
+  const existingPillars = document.querySelector('.pillars-strip');
+  if (existingPillars) existingPillars.remove();
+  if (step.pillars && step.pillars.length) {
+    const strip = make('div');
+    strip.className = 'pillars-strip';
+    for (const [title, desc] of step.pillars) {
+      const card = make('div');
+      card.className = 'pillar-card';
+      card.append(make('strong', title), make('span', desc));
+      strip.append(card);
+    }
+    dialogue.after(strip);
   }
 }
 function currentSlide() {
@@ -113,7 +213,7 @@ function draw() {
   el('body').textContent = s.body;
   el('evidence').replaceChildren();
   if (s.note) el('evidence').append(link(s.note, 'index.html#full-survey'));
-  if (s.kind === 'market') el('evidence').textContent = 'US pricing in USD · checked November 29, 2026';
+  if (s.kind === 'market') el('evidence').textContent = 'US pricing (USD) · checked Nov 29, 2026 · Official docs & US App Store';
   const cadNav = el('cad-views');
   cadNav.hidden = !s.tab;
   if (s.tab) {
