@@ -137,12 +137,12 @@ const stops = [
     "time": "06:35–08:00",
     "kicker": "Scan to CAD · Our living room",
     "title": "Where should the cat bed go?",
-    "body": "We used the measured scan as a reference in Blender. We rebuilt the walls, doorway and furniture as separate objects so we could test layouts at the scale of the real room.",
+    "body": "PawSpace fuses LiDAR depth frames into a room mesh at real scale. In our two MultiScan cases, a script generates editable furniture from each labelled object’s size, position and orientation.",
     "views": [
       {
         "button": "Scan + CAD",
         "heading": "Find the same sofa",
-        "detail": "Look to the right of the kitchen peninsula in both views. Select A and B to try two positions for a cat bed.",
+        "detail": "These views show our own scanned living room. Find the sofa on the right, then select A and B to try two positions for a cat bed.",
         "frames": [
           {
             "src": "assets/overview.jpg",
@@ -177,7 +177,7 @@ const stops = [
         }]
       }
     ],
-    "talk": "Look at the sofa on the right in both views. The scan even picked up the bag on the seat. To plan the room, we needed the sofa’s size and position. Using the measured scan as a guide, we rebuilt the room in Blender, with furniture we could move one piece at a time.\n\nHere’s our first placement. The dashed line marks a fifty-by-forty-centimetre cat bed. It fits in front of the sofa, but where would you put your feet when you stand up?\n\nWatch the bed as I switch to B. We’ve moved it sixty centimetres towards the window. The middle is clear now, but the bed’s outline comes within about eighteen centimetres of the fixed door frame. Before buying, we’d tape out that footprint at home and open the door all the way.",
+    "talk": "Look at the sofa on the right in both views. Depth fusion captures its surface. For layout planning, we want a sofa we can select and move. In our two MultiScan cases, a script reads the furniture labels and builds each piece at the recorded size, position and angle. Here’s what an editable layout lets us test in our own living room.\n\nThe dashed line marks a fifty-by-forty-centimetre cat bed. It fits in front of the sofa, but where would you put your feet when you stand up?\n\nWatch the bed as I switch to B. We’ve moved it sixty centimetres towards the window. The middle is clear now, but the bed’s outline comes within about eighteen centimetres of the fixed door frame. Before buying, we’d tape out that footprint at home and open the door all the way.",
     "action": "Start on Scan + CAD. At 0:30 select A · Sofa centre. At 0:50 select B · Window end and point to the door frame.",
     "bridge": "One scan let us compare two options. Now let’s use the same room to plan for all four pet supplies."
   },
