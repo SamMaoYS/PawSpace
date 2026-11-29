@@ -1,26 +1,26 @@
-const chapters = ["用户调研", "竞品分析", "App 扫描", "三维重建", "CAD 副本", "三个案例"];
+const chapters = ["User research","Competing tools","Room capture","3D reconstruction","CAD replica","Three cases"];
 const products = [
   {
     "name": "IKEA Kreativ",
     "img": "assets/products/ikea.jpg",
-    "label": "在自己的房间预览目录商品",
-    "price": "免费",
+    "label": "Preview IKEA furniture in your own room",
+    "price": "Free",
     "url": "https://www.ikea.com/us/en/customer-service/knowledge/articles/43460e1e-dd01-4fe8-86ac-74efecd7743f.html",
     "credit": "https://www.ikea.com/us/en/newsroom/corporate-news/ikea-launches-new-ai-powered-digital-experience-empowering-customers-to-create-lifelike-room-designs-pub58c94890/"
   },
   {
     "name": "Planner 5D",
     "img": "assets/products/planner.jpg",
-    "label": "扫描户型，调整家具尺寸与布局",
-    "price": "基础版免费 · Premium 年付 $59.99",
+    "label": "Scan a floor plan and try furniture layouts",
+    "price": "Free tier · Premium $59.99 billed annually",
     "url": "https://planner5d.com/pricing",
     "credit": "https://planner5d.com/ai-list/scan-your-room-and-turn-it-into-3d"
   },
   {
     "name": "magicplan",
     "img": "assets/products/magicplan.png",
-    "label": "测绘房间，交付户型与现场报告",
-    "price": "起始 2 个项目免费 · 付费按项目",
+    "label": "Measure a property and share floor plans and field reports",
+    "price": "First two projects free · paid plans priced per project",
     "url": "https://magicplan.app/pricing",
     "credit": "https://help.magicplan.app/create-and-view-3d-models-in-the-cloud"
   }
@@ -30,46 +30,46 @@ const stops = [
     "id": "research",
     "chapter": 0,
     "time": "00:00–01:30",
-    "kicker": "养宠家庭的布置难题",
-    "title": "第一次接猫回家，四样用品怎么一起摆？",
-    "body": "门口要换鞋，半岛边要端饭，沙发前要起身。每样用品单看都放得下，人和猫却要共用同一块地面。",
+    "kicker": "Designing for life with a pet",
+    "title": "Bringing home a cat. Where do four new things go?",
+    "body": "People take off shoes at the door, carry food past the kitchen peninsula, and get up from the sofa. A cat bed, litter tray, bowl mat and food bin all need a share of that same floor.",
     "frames": [
       {
         "src": "assets/showcase/pet-zones-render.jpg",
-        "label": "开放式客餐厅 · 入口、半岛和沙发共享一条通路",
-        "alt": "开放式客餐厅 · 入口、半岛和沙发共享一条通路"
+        "label": "Open-plan room · one route links the entrance, kitchen peninsula and sofa",
+        "alt": "Open-plan room · one route links the entrance, kitchen peninsula and sofa"
       }
     ],
-    "talk": "请大家看看入口，再看半岛边的凳子。假设今天接猫回家，要买窝、砂盆、碗和粮桶。只量每件商品的长宽，我们可能会把进门换鞋和蹲下清砂安排在同一个地方。我们的问卷先问上一次买了什么、后来为什么挪动，再问当时谁在做什么。网页里的 13 份情境样本用来演示研究方法。今天展示三个房间，请大家用开门、清砂和拉椅子这三个动作检验方案。",
-    "action": "指图，从门口沿半岛走到沙发。",
-    "bridge": "面对同一个购买决定，现在的空间工具能给我们什么？",
-    "note": "研究设计 · 13 份演示情境样本"
+    "talk": "Imagine coming home tonight with your first cat. You have bought a bed, a litter tray, bowls and a food bin. Each fits the spot you measured. Now picture someone taking off their shoes while you crouch to scoop the tray. You both need the same patch of floor. That is why our questionnaire starts with a recent purchase. Where did the item first go? Did you move it? What was someone trying to do at the time? The 13 household scenarios on our site illustrate that research method. Today we will use three rooms to test what these questions reveal. Watch for three everyday actions: opening a door, scooping litter and pulling out a chair.",
+    "action": "Follow the route from the entrance past the kitchen peninsula to the sofa.",
+    "bridge": "What help can a household already get before buying?",
+    "note": "Survey design · 13 illustrative household scenarios"
   },
   {
     "id": "market",
     "chapter": 1,
     "time": "01:30–02:45",
-    "kicker": "同一个购买任务",
-    "title": "买猫窝之前，三款工具各能给我什么？",
-    "body": "IKEA 给我看商品进屋的样子，Planner 5D 让我试几种家具布局，magicplan 把房间尺寸整理成图。",
+    "kicker": "One purchase, three tools",
+    "title": "What can I learn before I buy a cat bed?",
+    "body": "IKEA shows how a product looks at home. Planner 5D lets me try furniture layouts. magicplan gives me a measured plan of the room.",
     "frames": [],
-    "talk": "如果我想先看一件 IKEA 商品在卧室里的样子，第一张图就是它擅长的事。中间是 Planner 5D 的建房入口，适合继续画布局，付费版也可以改家具尺寸、用 AI 辅助设计。右边是 magicplan 交付的三维户型，重点是把现场尺寸和记录交给后续使用的人。三种工具分别对应看商品、做设计和量现场。我们想服务的是另一种很具体的时刻，我在买猫窝，家人提醒我明天还要在这里办公。",
-    "action": "从左到右指三张官方画面，各用一句讲清它交给住户什么。",
-    "bridge": "同一句购买问题，放进 PawSpace 会得到什么回答？",
+    "talk": "On the left, IKEA Kreativ lets me see catalogue furniture in my space. I would use it if I wanted to know how an IKEA piece looked next to the bed. In the middle is the starting screen for a Planner 5D project. I can build a layout, and the Premium plan includes item resizing and AI design tools. On the right, magicplan turns site measurements into a floor plan I can share. The prices use different units, so read each price beside the job it buys. Now imagine my partner looking over my shoulder and asking a very practical question. Tomorrow morning, will both of us still be able to use our desks?",
+    "action": "Point to each official product image and describe what a resident takes away.",
+    "bridge": "Here is how that question plays out in PawSpace.",
     "kind": "market"
   },
   {
     "id": "market-answer",
     "chapter": 1,
     "time": "02:45–04:00",
-    "kicker": "PawSpace · 产品定位",
-    "title": "“两个人都要拉椅子，这个窝该买多大、放哪边？”",
-    "body": "住户用一句话说出要保留的生活习惯。PawSpace 的全屋整合设计把人的家具、宠物用品和通行空间放在一起，AI 建议聚焦摆位和商品外尺寸。",
+    "kicker": "PawSpace in use",
+    "title": "“We both need desk space. What size cat bed should we try?”",
+    "body": "A resident describes a routine they want to keep. PawSpace uses the room layout to suggest a placement and the outside dimensions to shop for.",
     "frames": [
       {
         "src": "assets/final/73-A.webp",
-        "label": "床侧 · 到最近办公椅约 29 cm",
-        "alt": "床侧 · 到最近办公椅约 29 cm",
+        "label": "Beside the bed · 29 cm to the nearest chair",
+        "alt": "Beside the bed · 29 cm to the nearest chair",
         "marks": [
           [
             55.3,
@@ -81,11 +81,11 @@ const stops = [
       },
       {
         "src": "assets/final/73-B.webp",
-        "label": "床尾 · 到最近办公椅约 101 cm",
-        "alt": "床尾 · 到最近办公椅约 101 cm",
+        "label": "At the foot · 101 cm to the nearest chair",
+        "alt": "At the foot · 101 cm to the nearest chair",
         "marks": [
           [
-            40.0,
+            40,
             58.5,
             "101 cm",
             "green"
@@ -93,23 +93,23 @@ const stops = [
         ]
       }
     ],
-    "talk": "这句话已经交代了两件重要的事，椅子得照常用，猫窝的位置可以换。大家看两张相同比例的图，绿色是同一个尺寸，右图里它和椅子的距离大得多。住户拿到的是一个具体的购买候选和先试的位置，自己不用先画户型或学 CAD。我们的差异在于建议围绕养宠家庭要保留的动作展开，并把理由画在自己的房间里。这是基于该案例准备的问答演示，接下来我用三个房间把依据讲透。",
-    "action": "指绿色占地，再指两张图上同一把椅子。",
-    "bridge": "这些回答首先需要知道，房间里的东西有多大、在哪里。",
-    "question": "床侧和床尾都看着有空，我该先试哪边？",
-    "reply": "先按外沿 60 × 40 cm 试床尾。离最近的椅子多约 72 cm，再把两把椅子拉到平时起身的位置。"
+    "talk": "The resident has already told us what matters: two people need to get up from their desks, and the cat bed can move. Look at the green rectangle. It is the same size in both plans, but the nearest chair is much farther away on the right. That gives the resident a product size to look for, a place to try it and a reason for the choice. They can ask in everyday language without drawing a floor plan or learning CAD. We prepared this example exchange from the case measurements. Later we will return to this bedroom and see what happens if keeping the path past the bed matters more.",
+    "action": "Point to the green footprint, then to the nearest chair in both views.",
+    "bridge": "First we need to know where the furniture is and how much floor it occupies.",
+    "question": "Both spots look empty. Which one should we try first?",
+    "reply": "Try a 60 × 40 cm footprint at the foot of the bed. That leaves about 72 cm more space to the nearest chair. Pull both chairs back as you normally would."
   },
   {
     "id": "capture",
     "chapter": 2,
     "time": "04:00–05:20",
-    "kicker": "采集 · 住户做什么",
-    "title": "拿起 iPad，绕房间走一圈。",
-    "body": "沿门框、沙发和厨房半岛走一圈。App 同步记录彩色画面、LiDAR 深度和相机位置。",
+    "kicker": "Capture · the resident’s part",
+    "title": "Walk around the room with an iPad.",
+    "body": "The app records colour images, LiDAR depth and camera pose together as the resident moves past the doorway, sofa and kitchen peninsula.",
     "frames": [],
-    "talk": "视频里做的是第一套客餐厅的现场采集。注意镜头经过沙发扶手时，也看到了扶手旁边的地面。后面要放猫窝，这个边缘和门框一样重要。颜色帮我们认物，深度给出距离，位姿告诉我们这帧画面在屋里的哪个位置。住户在这里做的是拍房间。",
-    "action": "视频随翻页静音播放。指出门边和家具外缘。",
-    "bridge": "把这次走动的观察拼回一个有尺度的房间。",
+    "talk": "This is our own recording of the open-plan living room. Watch what enters the frame as the camera passes the arm of the sofa. We see the arm and the strip of floor next to it. Later that is exactly where we will try a cat bed. Colour helps us recognise the furniture, depth gives us distance, and camera pose tells us where the device was looking when it captured each frame. Moving around the furniture gives us a second view of edges we might have missed the first time. The resident’s part is a walk around a familiar room.",
+    "action": "The video plays on entry. Point out the doorway and the floor beside the sofa.",
+    "bridge": "Now we can bring those separate observations into one measured space.",
     "video": [
       "assets/showcase/app.mp4",
       "assets/showcase/app-cover.png"
@@ -119,13 +119,13 @@ const stops = [
     "id": "reconstruction",
     "chapter": 3,
     "time": "05:20–06:35",
-    "kicker": "重建 · 把尺寸留下来",
-    "title": "把每一帧深度放回同一个房间。",
-    "body": "利用相机位姿融合深度，得到米制网格。固定结构和家具边界都留在同一个坐标系里。",
+    "kicker": "Reconstruction · recovering scale",
+    "title": "Turn many views into one measured room.",
+    "body": "We align the depth frames using camera pose and fuse them into a mesh at real-world scale. The door frame and furniture edges share the same coordinates.",
     "frames": [],
-    "talk": "镜头走动时，沙发扶手会出现很多次。我们按相机位置把各帧深度对齐，同一块表面逐步拼到一起。这样量出来的尺寸才有共同参照。被家具挡住的角落可能缺扫。我们后面的判断都落在能辨认的边界上，门能否完全打开，要在现场做一次。",
-    "action": "沿视频中的相机轨迹指出房间轮廓。",
-    "bridge": "要比较新旧摆位，还需要能单独移动家具。",
+    "talk": "As the camera moves, the same sofa arm appears again and again. Each observation has a depth and a camera position. Aligning them puts all those views of the arm in one place. The doorway ends up in the same coordinate system, so we can ask how far the sofa is from that doorway. Look for a place near a wall where furniture hides the floor. The scan only records the surfaces it can see. We use identifiable edges for our measurements, and we keep a physical check for anything that has to move, such as a swinging door.",
+    "action": "Trace the camera path on screen and point out the outline of the room.",
+    "bridge": "To try a different layout, we also need to move furniture independently.",
     "video": [
       "assets/showcase/camera-path.mp4",
       "assets/showcase/camera-path.jpg"
@@ -135,56 +135,56 @@ const stops = [
     "id": "replica",
     "chapter": 4,
     "time": "06:35–08:00",
-    "kicker": "CAD · 方案从哪里来",
-    "title": "保留同一套家具，换一个摆法。",
-    "body": "左图保留扫描纹理，右图是等比例 CAD 副本。团队在副本里移动家具、标出候选用品的外沿，住户只需描述自己的使用习惯。",
+    "kicker": "CAD · preparing the alternatives",
+    "title": "Keep the room. Try a different arrangement.",
+    "body": "The textured scan is on the left and the scale replica is on the right. Our team can move furniture and draw a product footprint while the resident describes how they use the room.",
     "frames": [
       {
         "src": "assets/overview.jpg",
-        "label": "扫描 · 找到门、沙发和半岛",
-        "alt": "扫描 · 找到门、沙发和半岛"
+        "label": "Textured scan · doorway, sofa and peninsula",
+        "alt": "Textured scan · doorway, sofa and peninsula"
       },
       {
         "src": "assets/design-views/overview.jpg",
-        "label": "副本 · 同视角保留三处参照",
-        "alt": "副本 · 同视角保留三处参照"
+        "label": "CAD replica · the same three landmarks",
+        "alt": "CAD replica · the same three landmarks"
       }
     ],
-    "talk": "请在两张图上各找一次门框、沙发和半岛。它们的位置对应，所以改动一个物体以后，同一个视角可以量摆前和摆后。建模和方案整理在团队这一侧完成，住户面对的是布置问题和建议。第一套客餐厅由我们实地采集，另两个房间基于已有扫描制作副本。这三处是独立案例。接下来每一户都先交代现状，再给出一个能拿去试的决定。",
-    "action": "指两边图上相同的沙发与门口。",
-    "bridge": "第一户刚准备接猫，四样用品都还要找位置。"
+    "talk": "Find the doorway, the sofa and the kitchen peninsula in the scan. Now find the same three landmarks in the replica. Their positions match, which lets us change a single object and measure the result from the same viewpoint. We do the modelling and prepare the layouts. The household gets to answer a more familiar question: which activities should this room still support? We captured the first living room ourselves. For the other two cases we built replicas from existing scans. These are three separate homes, each with its own priorities. For each one, we will finish with a decision the household can try on site.",
+    "action": "Identify the same sofa, doorway and peninsula in both views.",
+    "bridge": "Our first household is preparing for a cat and needs places for four items."
   },
   {
     "id": "first-home",
     "chapter": 5,
     "time": "08:00–09:00",
-    "kicker": "案例一 · 开放式客餐厅 · 现状",
-    "title": "接猫前，先看全家每天走哪几步。",
-    "body": "从门口换鞋，经过厨房端饭，到沙发坐下。把用品都堆在方便取用的过道里，门口清砂和厨房端碗就容易撞在一起。",
+    "kicker": "Case 1 · Open-plan living room",
+    "title": "Where do people already walk?",
+    "body": "Trace the route from the entrance to the kitchen and sofa. Putting pet supplies along that route would make scooping litter and carrying bowls compete for space.",
     "frames": [
       {
         "src": "assets/showcase/replica-overview.jpg",
-        "label": "现状 · 客餐厅三维副本",
-        "alt": "现状 · 从玄关看向厨房半岛和沙发",
+        "label": "Existing layout · open-plan living room",
+        "alt": "View from the entrance toward the kitchen peninsula and sofa",
         "model": "assets/design.glb"
       }
     ],
-    "talk": "先带大家走一遍人的路线。门口要换鞋，半岛有人坐凳子，另一人可能正从水槽端东西去沙发。再加上猫的吃、睡和如厕，如果把用品沿同一条过道摊开，每次取粮都可能要绕。住户的问题是四样东西一起怎么买、怎么摆。",
-    "action": "沿入口、半岛、沙发指一遍。",
-    "bridge": "先把用品按每天在哪里用安排好。"
+    "talk": "Before adding anything, follow someone coming through the door with shopping. They stop to take off their shoes, walk past the peninsula and head for the sofa. Someone else may already be sitting on the folding stool or carrying a bowl from the sink. Now add a cat that needs somewhere to eat, sleep and use a litter tray. Choosing the nearest empty patch for each item could put several of those routines in the same narrow strip. Our first household wants to buy all four essentials together. Let us give each one a place and then check the route again.",
+    "action": "Trace the entrance, kitchen peninsula and sofa as the replica rotates.",
+    "bridge": "Start with where each item will actually be used."
   },
   {
     "id": "first-layout",
     "chapter": 5,
     "time": "09:00–10:15",
-    "kicker": "案例一 · 布局建议",
-    "title": "分开吃、睡和清洁，把厨房过道留给人。",
-    "body": "① 窝靠沙发扶手　② 砂盆试放玄关鞋柜侧　③ 双碗放半岛外侧　④ 粮桶从厨房过道移到电视柜旁。",
+    "kicker": "Case 1 · Proposed layout",
+    "title": "Keep the kitchen route clear.",
+    "body": "① Cat bed by the sofa arm. ② Litter tray by the shoe cabinet. ③ Bowls outside the peninsula. ④ Food bin against the wall by the TV unit.",
     "frames": [
       {
         "src": "assets/showcase/pet-zones-render.jpg",
-        "label": "推荐摆位 · 图上编号对应四件用品",
-        "alt": "推荐摆位 · 图上编号对应四件用品",
+        "label": "Proposed layout · numbers identify the four pet supplies",
+        "alt": "Proposed layout · numbers identify the four pet supplies",
         "pins": [
           [
             80.7,
@@ -209,45 +209,45 @@ const stops = [
         ]
       }
     ],
-    "talk": "先看四号粮桶。靠墙后，把厨房里端水的那段地面留了出来。三号双碗用一张能整张拿走清洗的垫子。一号猫窝留在起居区，二号砂盆试靠鞋柜。这个位置倒垃圾顺手，换鞋的人也会经过，所以要让一人蹲下、另一人进门。如果两个人得互相等，就把砂盆列为优先调整项。",
-    "action": "按 ④ → ③ → ① → ② 指位置。",
-    "bridge": "位置定下来，下一句通常就是该买多大的。",
-    "question": "家里常有人端碗穿过厨房，粮桶和双碗怎么摆？",
-    "reply": "粮桶贴电视柜旁的墙，双碗留在半岛外侧。先拉出折叠凳，再从双碗走到水槽。"
+    "talk": "Start at number four. Moving the food bin against the wall frees the part of the kitchen where people carry water. At number three, both bowls sit on a mat that lifts out for washing. The cat bed at number one stays in the living area near the sofa. Number two is the most interesting compromise. The shoe cabinet is a convenient place for a litter tray when someone is taking waste outside. It is also where another person stops to change shoes. Try one person crouching at the tray while another comes through the door. If either person has to wait, the tray is the first thing we would reconsider.",
+    "action": "Point to the numbered positions in this order: 4, 3, 1, 2.",
+    "bridge": "With candidate positions in mind, we can answer the shopping question.",
+    "question": "We carry dishes through the kitchen. Where should the food bin and bowls go?",
+    "reply": "Try the bin by the TV unit and the bowls outside the peninsula. Pull out the folding stool, then carry a bowl to the sink."
   },
   {
     "id": "first-sizes",
     "chapter": 5,
     "time": "10:15–11:30",
-    "kicker": "案例一 · 购买决定",
-    "title": "照着四个占地挑商品，先在门口试一遍。",
-    "body": "以商品最外沿筛选。窝的位置离固定门框约 18 cm，优先贴出轮廓把门打开，再请一人进门、另一人蹲下清砂。",
+    "kicker": "Case 1 · Shopping decision",
+    "title": "Shop by outside dimensions. Test the doorway first.",
+    "body": "The proposed cat bed sits about 18 cm from the fixed door frame. Tape out its footprint, open the door fully, then try entering while someone scoops the litter.",
     "frames": [
       {
         "src": "assets/showcase/measure-door.jpg",
-        "label": "猫窝预留区到固定门框约 18 cm · 模型静态边距",
-        "alt": "猫窝预留区到固定门框约 18 cm · 模型静态边距"
+        "label": "Cat bed footprint to fixed door frame · about 18 cm in the model",
+        "alt": "Cat bed footprint to fixed door frame · about 18 cm in the model"
       }
     ],
-    "talk": "住户现在可以带着四个占地去看商品。窝看外沿，砂盆包括盆沿，双碗看整张垫子，粮桶要算盖子和底座。门口是决定方案能否落地的地方。图上的十八厘米量到固定门框，所以摆上同尺寸纸箱后还要把门完全打开。若开门会碰，先试更浅的窝，再复量。",
-    "action": "报出四个候选尺寸，然后指图上的门框。",
-    "bridge": "第二户已经养猫。它需要调整旧摆位。",
+    "talk": "Here is what this household takes shopping. The bed footprint is fifty by forty centimetres. For the tray, include the rim. For the bowls, measure the entire mat. For the bin, include anything that extends past the base, such as the lid. Those details matter because retailers may list the sleeping area or bowl diameter instead. Notice where the eighteen-centimetre line ends in the picture. It ends at the fixed door frame. To find out whether the door can swing past the bed, mark the same outline on the floor and open the door fully. If it catches, try a shallower bed and measure again.",
+    "action": "Read the four candidate sizes, then point to the fixed door frame.",
+    "bridge": "Our second household already has a cat. Here the decision is what to move.",
     "facts": [
       [
-        "猫窝预留",
+        "Cat bed footprint",
         "50 × 40 cm"
       ],
       [
-        "砂盆盆体",
+        "Litter tray",
         "48 × 38 cm"
       ],
       [
-        "双碗垫",
+        "Bowl mat",
         "38 × 23 cm"
       ],
       [
-        "粮桶占地",
-        "约 25 × 20 cm"
+        "Food bin",
+        "About 25 × 20 cm"
       ]
     ]
   },
@@ -255,56 +255,56 @@ const stops = [
     "id": "pet-zones",
     "chapter": 5,
     "time": "11:30–12:05",
-    "kicker": "案例二 · 养猫客厅 · 现状",
-    "title": "猫的用品都有位置，清砂的人站哪儿？",
-    "body": "砂盆一边靠收纳箱，另一边受单椅影响。窗边要能端走水碗，沙发旁和电视桌旁的猫窝也要能取出窝垫。",
+    "kicker": "Case 2 · Living room with cats",
+    "title": "Where can someone crouch to scoop the litter?",
+    "body": "A storage box borders one side of the tray. An armchair limits the other. The household also needs to reach the water bowls and lift out the bedding near the sofa and TV.",
     "frames": [
       {
         "src": "assets/final/83-scan.webp",
-        "label": "养猫客厅 · 现有家具与用品",
-        "alt": "养猫客厅 · 现有家具与用品"
+        "label": "Living room · existing furniture and pet supplies",
+        "alt": "Living room · existing furniture and pet supplies"
       },
       {
         "src": "assets/final/zone-2.webp",
-        "label": "局部 · 砂盆与紧邻的收纳箱",
-        "alt": "局部 · 砂盆与紧邻的收纳箱"
+        "label": "Close-up · litter tray beside the storage box",
+        "alt": "Close-up · litter tray beside the storage box"
       }
     ],
-    "talk": "先看全景。这里有两个猫窝、窗边的碗和砂盆，猫已经习惯这些位置。放大清砂区，砂盆和收纳箱挨着。清砂的人要蹲、转身、提袋。把砂盆挪到别处会牵动更多用品，所以我们的第一选择是保留猫的布置，调人的活动区。",
-    "action": "先指全景里的单椅，再看右边的砂盆特写。",
-    "bridge": "住户说砂盆要保留，那我们还有什么能动？"
+    "talk": "Look first at the whole room. The cats already have two familiar beds, bowls by the window and a litter tray. Now look at the close-up. The storage box sits right beside the tray. A person needs space to crouch, turn and lift a bag. Moving the tray would change the cats’ routine. The household wants to see whether rearranging the seating can solve the problem.",
+    "action": "Point to the armchair in the overview and the storage box in the close-up.",
+    "bridge": "If the tray stays, what can move?"
   },
   {
     "id": "pet-room",
     "chapter": 5,
     "time": "12:05–12:30",
-    "kicker": "案例二 · 哪些位置要保留",
-    "title": "留下猫熟悉的窝、砂盆和碗。",
-    "body": "电视桌旁和沙发旁是休息区，窗边用来吃喝。优先试移单椅，把调整集中在清砂和沙发起身共用的区域。",
+    "kicker": "Case 2 · What stays in place",
+    "title": "Keep the cats’ familiar spots.",
+    "body": "Leave the beds by the TV and sofa and the bowls by the window. Try moving the armchair where the scooping area meets the space people use to get up from the sofa.",
     "frames": [
       {
         "src": "assets/final/83-model.webp",
-        "label": "三维副本 · 观察单椅与周围家具",
-        "alt": "三维副本 · 观察单椅与周围家具",
+        "label": "Room replica · the armchair and surrounding furniture",
+        "alt": "Room replica · the armchair and surrounding furniture",
         "model": "assets/scene_00083_00-replica.glb"
       }
     ],
-    "talk": "换到副本，先看中间的单椅。保留猫的两个窝、窗边的碗和原来的砂盆，就能把问题收窄成一个住户能决定的取舍：把多少地面留给清砂，多少留给沙发前活动？",
-    "action": "让副本自动旋转，指认单椅与沙发。",
-    "bridge": "下一页回到固定俯视图，先量原位。"
+    "talk": "Watch the armchair in the middle as the model turns. We are keeping the tray, beds and bowls where the cats know them. That leaves one decision for the household: how much of the shared floor should go to scooping and how much to moving around the sofa?",
+    "action": "Identify the armchair and sofa as the replica rotates.",
+    "bridge": "Freeze the view and measure the original arrangement."
   },
   {
     "id": "chair-test",
     "chapter": 5,
     "time": "12:30–13:45",
-    "kicker": "案例二 · 原摆位",
-    "title": "原位给沙发留了余量，砂盆侧较紧。",
-    "body": "单椅到砂盆约 88 cm，到沙发约 112 cm。常有人在沙发前经过时，这是值得保留的选择。",
+    "kicker": "Case 2 · Original layout",
+    "title": "The original layout leaves more room by the sofa.",
+    "body": "The armchair sits about 88 cm from the litter tray and 112 cm from the sofa. This arrangement is worth keeping if people often pass in front of the sofa.",
     "frames": [
       {
         "src": "assets/final/83-A.webp",
-        "label": "原位 · 砂盆侧 88 cm，沙发侧 112 cm",
-        "alt": "原位 · 砂盆侧 88 cm，沙发侧 112 cm",
+        "label": "Original · 88 cm to the tray, 112 cm to the sofa",
+        "alt": "Original · 88 cm to the tray, 112 cm to the sofa",
         "marks": [
           [
             72.3,
@@ -321,24 +321,24 @@ const stops = [
         ]
       }
     ],
-    "talk": "绿线从单椅量到砂盆，橙线从单椅量到沙发。两条线量的都是外缘之间的最近距离。原位给沙发一侧更多空间。如果家里常有两个人从沙发前经过，这个摆法有它的理由。现在换一个优先级，假设清砂是这家每天最麻烦的一件事。",
-    "action": "指绿色、橙色两条线，说明两端各是什么。",
-    "bridge": "下一页看单椅换位后，两边各得失多少。",
-    "question": "保留猫窝、水碗和砂盆，能不能让清砂的位置宽一点？",
-    "reply": "可以先试移动单椅，保持宠物用品原位。比较单椅两侧，分别看清砂和沙发起身的余量。"
+    "talk": "The green line runs from the armchair to the litter tray. The orange one runs from the same armchair to the sofa. Both show the shortest distance between the outside edges in the model. The original layout gives the sofa side more room. Imagine one person standing up while another walks past with a cup. Keeping that extra width could matter to them. Now change the household priority. Suppose the task they struggle with every day is scooping the litter. Keep your eye on the orange line as we move the chair and give the person at the tray more room.",
+    "action": "Trace the green and orange lines and name the objects at each end.",
+    "bridge": "How much does each side gain or lose?",
+    "question": "Can I make more room for scooping and leave the pet supplies where they are?",
+    "reply": "Try moving the armchair. Compare the space to crouch by the tray with the space to stand up from the sofa."
   },
   {
     "id": "chair-choice",
     "chapter": 5,
     "time": "13:45–15:30",
-    "kicker": "案例二 · 两种选择",
-    "title": "清砂侧多 65 cm，沙发侧少 26 cm。",
-    "body": "清砂优先，试挪椅。沙发前常有人经过，保留原位。两侧都想留宽，可另试移走砂盆旁的收纳箱，再量一次。",
+    "kicker": "Case 2 · Choosing a layout",
+    "title": "Gain 65 cm by the tray. Give up 26 cm by the sofa.",
+    "body": "Move the chair if scooping comes first. Keep its original position if the sofa route is busier. If both sides need space, try relocating the storage box and measure again.",
     "frames": [
       {
         "src": "assets/final/83-A.webp",
-        "label": "原位 · 砂盆侧 88 cm，沙发侧 112 cm",
-        "alt": "原位 · 砂盆侧 88 cm，沙发侧 112 cm",
+        "label": "Original · 88 cm to the tray, 112 cm to the sofa",
+        "alt": "Original · 88 cm to the tray, 112 cm to the sofa",
         "marks": [
           [
             72.3,
@@ -356,8 +356,8 @@ const stops = [
       },
       {
         "src": "assets/final/83-B.webp",
-        "label": "挪椅后 · 砂盆侧 153 cm，沙发侧 86 cm",
-        "alt": "挪椅后 · 砂盆侧 153 cm，沙发侧 86 cm",
+        "label": "Chair moved · 153 cm to the tray, 86 cm to the sofa",
+        "alt": "Chair moved · 153 cm to the tray, 86 cm to the sofa",
         "marks": [
           [
             66.6,
@@ -366,7 +366,7 @@ const stops = [
             "green"
           ],
           [
-            45.0,
+            45,
             66.7,
             "86 cm",
             "rust"
@@ -374,16 +374,16 @@ const stops = [
         ]
       }
     ],
-    "talk": "两张图方向一致，砂盆、碗、窝和沙发都保留原位。单椅向图左移六十五厘米、向下移二十五厘米，砂盆侧从八十八增到一百五十三，沙发侧从一百一十二减到八十六。一个房间里的空间重新分给了两种动作。让一个人蹲下清砂、另一个人从沙发起身经过。两人都能按平时习惯行动，就保留新摆位。这里没有要买的新品，一次换位就是候选方案。 如果两侧都要用，可以保留原椅位，另试把盆旁的收纳箱移走。这是待复量的第三种摆法，要先看箱子的新位置会不会挡住去窗边端水。",
-    "action": "先让观众看两张图，停两秒，再说清砂侧多 65 cm、沙发侧少 26 cm。",
-    "bridge": "最后一户把卧室也当双人工位，问题回到买之前。",
+    "talk": "The two plans have the same orientation. The tray, bowls, beds and sofa stay put. On the right, the armchair has moved sixty-five centimetres left and twenty-five down on the plan. Look at the green line first. The gap by the tray increases from eighty-eight to one hundred and fifty-three centimetres. The orange gap at the sofa drops from one hundred and twelve to eighty-six. A household can act on this trade-off. Ask one person to scoop while the other gets up and walks past the sofa. If they both have room to move comfortably, keep the new layout. If both sides are busy, another option is to leave the chair in its original place and move the storage box instead. That option needs a new measurement and a check that the box still leaves a clear route to the water bowls.",
+    "action": "Let the audience compare the plans for two seconds before reading the changes.",
+    "bridge": "The last household shares a bedroom and workspace. They want an answer before they buy.",
     "facts": [
       [
-        "单椅到砂盆",
+        "Chair to tray",
         "88 → 153 cm"
       ],
       [
-        "单椅到沙发",
+        "Chair to sofa",
         "112 → 86 cm"
       ]
     ]
@@ -392,38 +392,38 @@ const stops = [
     "id": "bedroom",
     "chapter": 5,
     "time": "15:30–16:30",
-    "kicker": "案例三 · 卧室与工作区 · 现状",
-    "title": "床边有空地，两张工作椅也要后退。",
-    "body": "床、两张桌子和两把椅子已经决定了工作区。新猫窝还要给从入口走到床边的人留路。",
+    "kicker": "Case 3 · Bedroom and shared workspace",
+    "title": "Two desk chairs need room to pull back.",
+    "body": "A bed, two desks and two chairs already share this room. Adding a cat bed also changes the route from the entrance to the bed.",
     "frames": [
       {
         "src": "assets/final/73-scan.webp",
-        "label": "现状 · 床和双椅工作区",
-        "alt": "现状 · 床和双椅工作区"
+        "label": "Textured scan · bed and two-chair workspace",
+        "alt": "Textured scan · bed and two-chair workspace"
       },
       {
         "src": "assets/final/73-model.webp",
-        "label": "三维副本 · 床和双椅工作区",
-        "alt": "卧室与工作区 · 床旁是两把办公椅",
+        "label": "Room replica · bed and two-chair workspace",
+        "alt": "Two office chairs beside the bed in the room replica",
         "model": "assets/scene_00073_00-replica.glb"
       }
     ],
-    "talk": "先认出床和两把办公椅，再看从入口走到床的路线。家具静止时床边看起来有一块空地，但工作的人还要把椅子拉开。我们保留床、桌和两把椅子，把同一个猫窝的占地分别放到床侧和床尾。这样只换一个条件就能比较两种选择。",
-    "action": "在扫描与副本中指出床、两把椅子和入口。",
-    "bridge": "先看最容易想到的床侧。"
+    "talk": "Start with the bed and the two chairs. Now follow the path someone takes from the entrance to the bed. When nobody is sitting at the desks, the floor beside the bed looks available. During the working day, the chairs roll back into that space. We leave the desks, chairs and bed in place and try the same product footprint in two spots. That way the difference between the plans comes from where the cat bed goes.",
+    "action": "Locate both chairs, the bed and the entrance in the scan and replica.",
+    "bridge": "First try the obvious spot beside the bed."
   },
   {
     "id": "bedside",
     "chapter": 5,
     "time": "16:30–17:35",
-    "kicker": "案例三 · 方案 A",
-    "title": "放床侧，猫窝离椅子只剩 29 cm。",
-    "body": "绿色矩形为 60 × 40 cm 的商品外沿。床侧保留了床尾通路，但工作时拉椅起身会用到这段空间。",
+    "kicker": "Case 3 · Option A",
+    "title": "Beside the bed, the nearest chair is 29 cm away.",
+    "body": "The green rectangle shows a 60 × 40 cm outer footprint. This spot keeps the foot of the bed clear, but a desk chair may need the gap when someone stands up.",
     "frames": [
       {
         "src": "assets/final/73-A.webp",
-        "label": "床侧 · 到最近办公椅约 29 cm",
-        "alt": "床侧 · 到最近办公椅约 29 cm",
+        "label": "Beside the bed · 29 cm to the nearest chair",
+        "alt": "Beside the bed · 29 cm to the nearest chair",
         "marks": [
           [
             55.3,
@@ -434,24 +434,24 @@ const stops = [
         ]
       }
     ],
-    "talk": "假设店里看中一款长六十宽四十厘米的窝。注意量的是整个商品的外缘。摆在床侧，到较近办公椅的静态边距约二十九厘米。如果选择这里，最先要试的是两个人从书桌前起身。用户很自然会追问，有没有不动书桌的第二种办法。",
-    "action": "指绿色矩形，再沿短线指到办公椅。",
-    "bridge": "保持同一个尺寸，把猫窝移到床尾。",
-    "question": "想保留床尾过道，还想在床边放窝，先检查什么？",
-    "reply": "先在床侧贴出 60 × 40 cm，两把椅子依次拉到起身位置。若会碰到猫窝，优先试床尾。"
+    "talk": "Imagine finding a cat bed you like in a shop. Its outside dimensions are sixty by forty centimetres, including the padded sides. The green rectangle is that exact footprint on the floor. Here, beside the bed, the nearest desk chair is about twenty-nine centimetres away in its parked position. There is a good reason to want this spot: the route around the foot of the bed stays open. The question is whether both residents can still stand up from their desks. Tape out the rectangle and pull each chair back the way its user actually does.",
+    "action": "Point to the green rectangle and follow the short line to the chair.",
+    "bridge": "Keep the product size and try the foot of the bed.",
+    "question": "I want to keep the foot of the bed clear. What should I check beside the bed?",
+    "reply": "Mark out 60 × 40 cm beside the bed. Pull both chairs back to stand up. If either crosses the outline, try the foot of the bed."
   },
   {
     "id": "bedroom-choice",
     "chapter": 5,
     "time": "17:35–19:15",
-    "kicker": "案例三 · 方案 B 与购买建议",
-    "title": "先试床尾，再决定要不要下单。",
-    "body": "床尾到最近办公椅约 101 cm，比床侧多 72 cm。若床尾是常走的过道，可另试床侧摆窝、闲椅收进桌下，再检验双人办公时的余量。",
+    "kicker": "Case 3 · Option B and purchase decision",
+    "title": "Try the foot of the bed before ordering.",
+    "body": "This spot leaves about 101 cm to the nearest chair, a gain of 72 cm. If the route past the bed matters more, try the side again with the spare chair tucked in. Check it with both desks in use.",
     "frames": [
       {
         "src": "assets/final/73-A.webp",
-        "label": "床侧 · 到最近办公椅约 29 cm",
-        "alt": "床侧 · 到最近办公椅约 29 cm",
+        "label": "Beside the bed · 29 cm to the nearest chair",
+        "alt": "Beside the bed · 29 cm to the nearest chair",
         "marks": [
           [
             55.3,
@@ -463,11 +463,11 @@ const stops = [
       },
       {
         "src": "assets/final/73-B.webp",
-        "label": "床尾 · 到最近办公椅约 101 cm",
-        "alt": "床尾 · 到最近办公椅约 101 cm",
+        "label": "At the foot · 101 cm to the nearest chair",
+        "alt": "At the foot · 101 cm to the nearest chair",
         "marks": [
           [
-            40.0,
+            40,
             58.5,
             "101 cm",
             "green"
@@ -475,38 +475,38 @@ const stops = [
         ]
       }
     ],
-    "talk": "还是同一款候选。两张图里只动绿色猫窝，床尾给工作区多出七十二厘米。如果两个人每天都用桌子，先试床尾。若每天夜里都经过床尾，也应该走一遍那条路。采购建议是先按外尺寸六十乘四十筛选，把轮廓贴在床尾，同时拉椅、走路。如果实际商品外沿更大，就重新画轮廓测量。模型能支持这一档候选，但无法据此推出任意商品的最大尺寸。 如果住户更在意床尾通行，可以先保留床侧方案，试把闲置的那把椅子收进桌下。两个人同时办公时再拉出两把椅子，检查方案在最拥挤时是否仍合用。",
-    "action": "对照两个绿色占地，最后把手指从入口划到床边。",
-    "bridge": "三户的提问不同，住户拿走的都是一个可以验证的决定。",
-    "question": "我们每天都用两张桌子，先看哪种尺寸和摆位？",
-    "reply": "先试外沿 60 × 40 cm、摆在床尾的款式。把椅子拉开，再沿入口走到床边，确认后下单。"
+    "talk": "The green rectangle is still sixty by forty. At the foot of the bed, the closest chair is now about one hundred and one centimetres away. That gives the work area seventy-two centimetres more clearance. For two people who use both desks every day, this is the spot to try first. Tape out the footprint, pull back both chairs, and walk from the door to the bed as you would at night. If a particular product is larger at the base or has a thick rim, repeat the test with its actual dimensions. The case supports a candidate size and a place to try it. If the household cares most about keeping the foot of the bed clear, it can revisit the other option and tuck a spare chair under its desk. The deciding test is what happens when both desks are occupied.",
+    "action": "Compare the two green rectangles, then trace the walk from the door to the bed.",
+    "bridge": "Each household now has a decision it can test.",
+    "question": "We use both desks every day. What size and position should we try first?",
+    "reply": "Try a 60 × 40 cm outer footprint at the foot of the bed. Pull the chairs out and walk to the bedside before placing the order."
   },
   {
     "id": "close",
     "chapter": 5,
     "time": "19:15–20:00",
-    "kicker": "回到住户的决定",
-    "title": "买什么尺寸、摆在哪、搬之前先试什么。",
-    "body": "住户描述生活习惯，PawSpace 把全屋里的家具、用品和人的动作放在一张图里，给出有尺寸依据的摆位选择。",
+    "kicker": "Three household decisions",
+    "title": "What size? Which spot? What should we try first?",
+    "body": "Residents describe the routines they want to keep. PawSpace puts furniture, pet supplies and the space people need to move on the same plan.",
     "frames": [
       {
         "src": "assets/showcase/pet-zones-render.jpg",
-        "label": "第一次养猫 · 四件用品一起选尺寸",
-        "alt": "第一次养猫 · 四件用品一起选尺寸"
+        "label": "First cat · size four essentials together",
+        "alt": "First cat · size four essentials together"
       },
       {
         "src": "assets/final/83-B.webp",
-        "label": "已有用品 · 换椅位给清砂腾地方",
-        "alt": "已有用品 · 换椅位给清砂腾地方"
+        "label": "Familiar pet supplies · shift the chair to make room for scooping",
+        "alt": "Familiar pet supplies · shift the chair to make room for scooping"
       },
       {
         "src": "assets/final/73-B.webp",
-        "label": "卧室办公 · 先在床尾试 60 × 40 cm",
-        "alt": "卧室办公 · 先在床尾试 60 × 40 cm"
+        "label": "Shared workspace · try 60 × 40 cm at the foot of the bed",
+        "alt": "Shared workspace · try 60 × 40 cm at the foot of the bed"
       }
     ],
-    "talk": "第一户拿走了四件用品的位置和候选尺寸。第二户保留了猫熟悉的位置，知道挪椅以后哪边变宽、哪边变窄。第三户在下单前选出了先试的位置。我们的价值是让养宠家庭用日常语言说明哪些习惯要保留，就能看到建议如何影响整个房间。谢谢大家。",
-    "action": "三张图各用一句收束，停在本页进入问答。",
+    "talk": "The first household leaves with four candidate sizes and places to try them. The second can keep the cats’ familiar spots and see exactly what moving a chair costs at the sofa. The third knows which spot to test before buying a bed. In each case, a resident can start with an ordinary question about life at home and see how a recommendation affects everyone who uses the room. Thank you.",
+    "action": "Give each household one sentence, then leave the three views up for questions.",
     "bridge": ""
   }
 ];

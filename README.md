@@ -1,6 +1,6 @@
 # PawSpace
 
-**[20 分钟 Final 展示](https://sammaoys.github.io/PawSpace/final.html)** · [PawSpace 项目首页](https://sammaoys.github.io/PawSpace/) · LiDAR room scanning & pet-friendly spatial planning
+**[20-minute final presentation](https://sammaoys.github.io/PawSpace/final.html)** · [PawSpace 项目首页](https://sammaoys.github.io/PawSpace/) · LiDAR room scanning & pet-friendly spatial planning
 
 PawSpace 面向养宠家庭，将真实房间的 LiDAR 扫描、三维重建与宠物用品布置结合起来，帮助用户检查尺寸、开门空间及日常通行路线。在线演示包含 App 操作视频、扫描与 CAD 对比、交互式宠物区域布置、用户研究问卷和竞品分析。13 份情境样本用于演示，并非真实调研结果。
 

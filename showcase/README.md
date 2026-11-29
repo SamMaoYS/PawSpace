@@ -1,6 +1,6 @@
 # PawSpace 房间展示
 
-**[20 分钟 Final 展示](https://sammaoys.github.io/PawSpace/final.html)** · [项目首页](https://sammaoys.github.io/PawSpace/) · [中文讲稿](https://sammaoys.github.io/PawSpace/final-script.txt)
+**[20-minute final presentation](https://sammaoys.github.io/PawSpace/final.html)** · [项目首页](https://sammaoys.github.io/PawSpace/) · [English speaker script](https://sammaoys.github.io/PawSpace/final-script.txt)
 
 这个演示从 App 扫描开始，在同一视角对比实景扫描与虚拟副本，展示宠物用品的交互式布置、家庭研究问卷及竞品比较。
 

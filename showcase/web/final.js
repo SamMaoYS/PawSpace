@@ -58,12 +58,12 @@ function productCard(product) {
   const card = make('figure');
   const field = make('div');
   field.className = 'product-image';
-  field.append(photo(product.img, product.name + ' 官方产品画面'));
+  field.append(photo(product.img, product.name + ' product image'));
   const caption = make('figcaption');
   caption.append(make('strong', product.name), make('p', product.label), make('small', product.price));
   const sources = make('div');
   sources.className = 'sources';
-  sources.append(link('产品画面', product.credit), link('功能与定价', product.url));
+  sources.append(link('Image source', product.credit), link('Features and pricing', product.url));
   caption.append(sources);
   card.append(field, caption);
   return card;
@@ -92,7 +92,7 @@ function showVisual(step) {
   const dialogue = el('dialogue');
   dialogue.replaceChildren();
   if (step.question) {
-    for (const [label, text] of [['住户问', step.question], ['AI 建议示例', step.reply]]) {
+    for (const [label, text] of [['Resident', step.question], ['Example AI reply', step.reply]]) {
       const line = make('div');
       line.append(make('strong', label), make('span', text));
       dialogue.append(line);
@@ -108,14 +108,14 @@ function draw() {
   el('body').textContent = s.body;
   el('evidence').replaceChildren();
   if (s.note) el('evidence').append(link(s.note, 'index.html#full-survey'));
-  if (s.kind === 'market') el('evidence').textContent = '美国官网定价 · 美元 · 2026-11-29 核对';
+  if (s.kind === 'market') el('evidence').textContent = 'US pricing in USD · checked November 29, 2026';
   el('metrics').replaceChildren();
   for (const [label, value] of s.facts || []) {
     const item = make('div');
     item.append(make('dt', label), make('dd', value));
     el('metrics').append(item);
   }
-  el('status').textContent = (page + 1) + ' / ' + stops.length + '　·　' + s.time;
+  el('status').textContent = (page + 1) + ' / ' + stops.length + '  ·  ' + s.time;
   el('prev').disabled = page === 0;
   el('next').disabled = page === stops.length - 1;
   el('cue').textContent = s.action;

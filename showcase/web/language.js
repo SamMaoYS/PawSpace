@@ -1,7 +1,7 @@
 /* Localise presentation text only. Values used for filters, answers and IDs stay stable. */
 const originalText=new WeakMap(),originalAttrs=new WeakMap();
 const hasHan=s=>/[\u3400-\u9fff]/.test(s);
-let reportLanguage=readLocal('language','zh')==='en'?'en':'zh';
+let reportLanguage=readLocal('language','en')==='en'?'en':'zh';
 function toEnglish(value){
   const s=String(value);
   if(englishCopy[s])return englishCopy[s];

@@ -1,210 +1,232 @@
-PawSpace · 20 分钟 Final 讲稿
-投影时按 → 或「下一页」。每页自动就位，视频静音播放。每页时间为排练分配。
+PawSpace | 20-minute final presentation
+Use the right arrow or Next to advance. Each slide opens in its planned view. Videos play muted. Times are rehearsal targets.
 
-00:00–01:30　用户调研　养宠家庭的布置难题
-第一次接猫回家，四样用品怎么一起摆？
+00:00–01:30  |  User research  |  Designing for life with a pet
 
-画面提示　指图，从门口沿半岛走到沙发。
+Bringing home a cat. Where do four new things go?
 
-请大家看看入口，再看半岛边的凳子。假设今天接猫回家，要买窝、砂盆、碗和粮桶。只量每件商品的长宽，我们可能会把进门换鞋和蹲下清砂安排在同一个地方。我们的问卷先问上一次买了什么、后来为什么挪动，再问当时谁在做什么。网页里的 13 份情境样本用来演示研究方法。今天展示三个房间，请大家用开门、清砂和拉椅子这三个动作检验方案。
+On screen: Follow the route from the entrance past the kitchen peninsula to the sofa.
 
-转场　面对同一个购买决定，现在的空间工具能给我们什么？
+Imagine coming home tonight with your first cat. You have bought a bed, a litter tray, bowls and a food bin. Each fits the spot you measured. Now picture someone taking off their shoes while you crouch to scoop the tray. You both need the same patch of floor. That is why our questionnaire starts with a recent purchase. Where did the item first go? Did you move it? What was someone trying to do at the time? The 13 household scenarios on our site illustrate that research method. Today we will use three rooms to test what these questions reveal. Watch for three everyday actions: opening a door, scooping litter and pulling out a chair.
 
-──────────────
+Transition: What help can a household already get before buying?
 
-01:30–02:45　竞品分析　同一个购买任务
-买猫窝之前，三款工具各能给我什么？
+────────────────
 
-画面提示　从左到右指三张官方画面，各用一句讲清它交给住户什么。
+01:30–02:45  |  Competing tools  |  One purchase, three tools
 
-如果我想先看一件 IKEA 商品在卧室里的样子，第一张图就是它擅长的事。中间是 Planner 5D 的建房入口，适合继续画布局，付费版也可以改家具尺寸、用 AI 辅助设计。右边是 magicplan 交付的三维户型，重点是把现场尺寸和记录交给后续使用的人。三种工具分别对应看商品、做设计和量现场。我们想服务的是另一种很具体的时刻，我在买猫窝，家人提醒我明天还要在这里办公。
+What can I learn before I buy a cat bed?
 
-转场　同一句购买问题，放进 PawSpace 会得到什么回答？
+On screen: Point to each official product image and describe what a resident takes away.
 
-──────────────
+On the left, IKEA Kreativ lets me see catalogue furniture in my space. I would use it if I wanted to know how an IKEA piece looked next to the bed. In the middle is the starting screen for a Planner 5D project. I can build a layout, and the Premium plan includes item resizing and AI design tools. On the right, magicplan turns site measurements into a floor plan I can share. The prices use different units, so read each price beside the job it buys. Now imagine my partner looking over my shoulder and asking a very practical question. Tomorrow morning, will both of us still be able to use our desks?
 
-02:45–04:00　竞品分析　PawSpace · 产品定位
-“两个人都要拉椅子，这个窝该买多大、放哪边？”
+Transition: Here is how that question plays out in PawSpace.
 
-画面提示　指绿色占地，再指两张图上同一把椅子。
+────────────────
 
-住户问　床侧和床尾都看着有空，我该先试哪边？
-建议示例　先按外沿 60 × 40 cm 试床尾。离最近的椅子多约 72 cm，再把两把椅子拉到平时起身的位置。
+02:45–04:00  |  Competing tools  |  PawSpace in use
 
-这句话已经交代了两件重要的事，椅子得照常用，猫窝的位置可以换。大家看两张相同比例的图，绿色是同一个尺寸，右图里它和椅子的距离大得多。住户拿到的是一个具体的购买候选和先试的位置，自己不用先画户型或学 CAD。我们的差异在于建议围绕养宠家庭要保留的动作展开，并把理由画在自己的房间里。这是基于该案例准备的问答演示，接下来我用三个房间把依据讲透。
+“We both need desk space. What size cat bed should we try?”
 
-转场　这些回答首先需要知道，房间里的东西有多大、在哪里。
+On screen: Point to the green footprint, then to the nearest chair in both views.
 
-──────────────
+Resident: “Both spots look empty. Which one should we try first?”
 
-04:00–05:20　App 扫描　采集 · 住户做什么
-拿起 iPad，绕房间走一圈。
+Example AI reply: “Try a 60 × 40 cm footprint at the foot of the bed. That leaves about 72 cm more space to the nearest chair. Pull both chairs back as you normally would.”
 
-画面提示　视频随翻页静音播放。指出门边和家具外缘。
+The resident has already told us what matters: two people need to get up from their desks, and the cat bed can move. Look at the green rectangle. It is the same size in both plans, but the nearest chair is much farther away on the right. That gives the resident a product size to look for, a place to try it and a reason for the choice. They can ask in everyday language without drawing a floor plan or learning CAD. We prepared this example exchange from the case measurements. Later we will return to this bedroom and see what happens if keeping the path past the bed matters more.
 
-视频里做的是第一套客餐厅的现场采集。注意镜头经过沙发扶手时，也看到了扶手旁边的地面。后面要放猫窝，这个边缘和门框一样重要。颜色帮我们认物，深度给出距离，位姿告诉我们这帧画面在屋里的哪个位置。住户在这里做的是拍房间。
+Transition: First we need to know where the furniture is and how much floor it occupies.
 
-转场　把这次走动的观察拼回一个有尺度的房间。
+────────────────
 
-──────────────
+04:00–05:20  |  Room capture  |  Capture · the resident’s part
 
-05:20–06:35　三维重建　重建 · 把尺寸留下来
-把每一帧深度放回同一个房间。
+Walk around the room with an iPad.
 
-画面提示　沿视频中的相机轨迹指出房间轮廓。
+On screen: The video plays on entry. Point out the doorway and the floor beside the sofa.
 
-镜头走动时，沙发扶手会出现很多次。我们按相机位置把各帧深度对齐，同一块表面逐步拼到一起。这样量出来的尺寸才有共同参照。被家具挡住的角落可能缺扫。我们后面的判断都落在能辨认的边界上，门能否完全打开，要在现场做一次。
+This is our own recording of the open-plan living room. Watch what enters the frame as the camera passes the arm of the sofa. We see the arm and the strip of floor next to it. Later that is exactly where we will try a cat bed. Colour helps us recognise the furniture, depth gives us distance, and camera pose tells us where the device was looking when it captured each frame. Moving around the furniture gives us a second view of edges we might have missed the first time. The resident’s part is a walk around a familiar room.
 
-转场　要比较新旧摆位，还需要能单独移动家具。
+Transition: Now we can bring those separate observations into one measured space.
 
-──────────────
+────────────────
 
-06:35–08:00　CAD 副本　CAD · 方案从哪里来
-保留同一套家具，换一个摆法。
+05:20–06:35  |  3D reconstruction  |  Reconstruction · recovering scale
 
-画面提示　指两边图上相同的沙发与门口。
+Turn many views into one measured room.
 
-请在两张图上各找一次门框、沙发和半岛。它们的位置对应，所以改动一个物体以后，同一个视角可以量摆前和摆后。建模和方案整理在团队这一侧完成，住户面对的是布置问题和建议。第一套客餐厅由我们实地采集，另两个房间基于已有扫描制作副本。这三处是独立案例。接下来每一户都先交代现状，再给出一个能拿去试的决定。
+On screen: Trace the camera path on screen and point out the outline of the room.
 
-转场　第一户刚准备接猫，四样用品都还要找位置。
+As the camera moves, the same sofa arm appears again and again. Each observation has a depth and a camera position. Aligning them puts all those views of the arm in one place. The doorway ends up in the same coordinate system, so we can ask how far the sofa is from that doorway. Look for a place near a wall where furniture hides the floor. The scan only records the surfaces it can see. We use identifiable edges for our measurements, and we keep a physical check for anything that has to move, such as a swinging door.
 
-──────────────
+Transition: To try a different layout, we also need to move furniture independently.
 
-08:00–09:00　三个案例　案例一 · 开放式客餐厅 · 现状
-接猫前，先看全家每天走哪几步。
+────────────────
 
-画面提示　沿入口、半岛、沙发指一遍。
+06:35–08:00  |  CAD replica  |  CAD · preparing the alternatives
 
-先带大家走一遍人的路线。门口要换鞋，半岛有人坐凳子，另一人可能正从水槽端东西去沙发。再加上猫的吃、睡和如厕，如果把用品沿同一条过道摊开，每次取粮都可能要绕。住户的问题是四样东西一起怎么买、怎么摆。
+Keep the room. Try a different arrangement.
 
-转场　先把用品按每天在哪里用安排好。
+On screen: Identify the same sofa, doorway and peninsula in both views.
 
-──────────────
+Find the doorway, the sofa and the kitchen peninsula in the scan. Now find the same three landmarks in the replica. Their positions match, which lets us change a single object and measure the result from the same viewpoint. We do the modelling and prepare the layouts. The household gets to answer a more familiar question: which activities should this room still support? We captured the first living room ourselves. For the other two cases we built replicas from existing scans. These are three separate homes, each with its own priorities. For each one, we will finish with a decision the household can try on site.
 
-09:00–10:15　三个案例　案例一 · 布局建议
-分开吃、睡和清洁，把厨房过道留给人。
+Transition: Our first household is preparing for a cat and needs places for four items.
 
-画面提示　按 ④ → ③ → ① → ② 指位置。
+────────────────
 
-住户问　家里常有人端碗穿过厨房，粮桶和双碗怎么摆？
-建议示例　粮桶贴电视柜旁的墙，双碗留在半岛外侧。先拉出折叠凳，再从双碗走到水槽。
+08:00–09:00  |  Three cases  |  Case 1 · Open-plan living room
 
-先看四号粮桶。靠墙后，把厨房里端水的那段地面留了出来。三号双碗用一张能整张拿走清洗的垫子。一号猫窝留在起居区，二号砂盆试靠鞋柜。这个位置倒垃圾顺手，换鞋的人也会经过，所以要让一人蹲下、另一人进门。如果两个人得互相等，就把砂盆列为优先调整项。
+Where do people already walk?
 
-转场　位置定下来，下一句通常就是该买多大的。
+On screen: Trace the entrance, kitchen peninsula and sofa as the replica rotates.
 
-──────────────
+Before adding anything, follow someone coming through the door with shopping. They stop to take off their shoes, walk past the peninsula and head for the sofa. Someone else may already be sitting on the folding stool or carrying a bowl from the sink. Now add a cat that needs somewhere to eat, sleep and use a litter tray. Choosing the nearest empty patch for each item could put several of those routines in the same narrow strip. Our first household wants to buy all four essentials together. Let us give each one a place and then check the route again.
 
-10:15–11:30　三个案例　案例一 · 购买决定
-照着四个占地挑商品，先在门口试一遍。
+Transition: Start with where each item will actually be used.
 
-画面提示　报出四个候选尺寸，然后指图上的门框。
+────────────────
 
-住户现在可以带着四个占地去看商品。窝看外沿，砂盆包括盆沿，双碗看整张垫子，粮桶要算盖子和底座。门口是决定方案能否落地的地方。图上的十八厘米量到固定门框，所以摆上同尺寸纸箱后还要把门完全打开。若开门会碰，先试更浅的窝，再复量。
+09:00–10:15  |  Three cases  |  Case 1 · Proposed layout
 
-转场　第二户已经养猫。它需要调整旧摆位。
+Keep the kitchen route clear.
 
-──────────────
+On screen: Point to the numbered positions in this order: 4, 3, 1, 2.
 
-11:30–12:05　三个案例　案例二 · 养猫客厅 · 现状
-猫的用品都有位置，清砂的人站哪儿？
+Resident: “We carry dishes through the kitchen. Where should the food bin and bowls go?”
 
-画面提示　先指全景里的单椅，再看右边的砂盆特写。
+Example AI reply: “Try the bin by the TV unit and the bowls outside the peninsula. Pull out the folding stool, then carry a bowl to the sink.”
 
-先看全景。这里有两个猫窝、窗边的碗和砂盆，猫已经习惯这些位置。放大清砂区，砂盆和收纳箱挨着。清砂的人要蹲、转身、提袋。把砂盆挪到别处会牵动更多用品，所以我们的第一选择是保留猫的布置，调人的活动区。
+Start at number four. Moving the food bin against the wall frees the part of the kitchen where people carry water. At number three, both bowls sit on a mat that lifts out for washing. The cat bed at number one stays in the living area near the sofa. Number two is the most interesting compromise. The shoe cabinet is a convenient place for a litter tray when someone is taking waste outside. It is also where another person stops to change shoes. Try one person crouching at the tray while another comes through the door. If either person has to wait, the tray is the first thing we would reconsider.
 
-转场　住户说砂盆要保留，那我们还有什么能动？
+Transition: With candidate positions in mind, we can answer the shopping question.
 
-──────────────
+────────────────
 
-12:05–12:30　三个案例　案例二 · 哪些位置要保留
-留下猫熟悉的窝、砂盆和碗。
+10:15–11:30  |  Three cases  |  Case 1 · Shopping decision
 
-画面提示　让副本自动旋转，指认单椅与沙发。
+Shop by outside dimensions. Test the doorway first.
 
-换到副本，先看中间的单椅。保留猫的两个窝、窗边的碗和原来的砂盆，就能把问题收窄成一个住户能决定的取舍：把多少地面留给清砂，多少留给沙发前活动？
+On screen: Read the four candidate sizes, then point to the fixed door frame.
 
-转场　下一页回到固定俯视图，先量原位。
+Here is what this household takes shopping. The bed footprint is fifty by forty centimetres. For the tray, include the rim. For the bowls, measure the entire mat. For the bin, include anything that extends past the base, such as the lid. Those details matter because retailers may list the sleeping area or bowl diameter instead. Notice where the eighteen-centimetre line ends in the picture. It ends at the fixed door frame. To find out whether the door can swing past the bed, mark the same outline on the floor and open the door fully. If it catches, try a shallower bed and measure again.
 
-──────────────
+Transition: Our second household already has a cat. Here the decision is what to move.
 
-12:30–13:45　三个案例　案例二 · 原摆位
-原位给沙发留了余量，砂盆侧较紧。
+────────────────
 
-画面提示　指绿色、橙色两条线，说明两端各是什么。
+11:30–12:05  |  Three cases  |  Case 2 · Living room with cats
 
-住户问　保留猫窝、水碗和砂盆，能不能让清砂的位置宽一点？
-建议示例　可以先试移动单椅，保持宠物用品原位。比较单椅两侧，分别看清砂和沙发起身的余量。
+Where can someone crouch to scoop the litter?
 
-绿线从单椅量到砂盆，橙线从单椅量到沙发。两条线量的都是外缘之间的最近距离。原位给沙发一侧更多空间。如果家里常有两个人从沙发前经过，这个摆法有它的理由。现在换一个优先级，假设清砂是这家每天最麻烦的一件事。
+On screen: Point to the armchair in the overview and the storage box in the close-up.
 
-转场　下一页看单椅换位后，两边各得失多少。
+Look first at the whole room. The cats already have two familiar beds, bowls by the window and a litter tray. Now look at the close-up. The storage box sits right beside the tray. A person needs space to crouch, turn and lift a bag. Moving the tray would change the cats’ routine. The household wants to see whether rearranging the seating can solve the problem.
 
-──────────────
+Transition: If the tray stays, what can move?
 
-13:45–15:30　三个案例　案例二 · 两种选择
-清砂侧多 65 cm，沙发侧少 26 cm。
+────────────────
 
-画面提示　先让观众看两张图，停两秒，再说清砂侧多 65 cm、沙发侧少 26 cm。
+12:05–12:30  |  Three cases  |  Case 2 · What stays in place
 
-两张图方向一致，砂盆、碗、窝和沙发都保留原位。单椅向图左移六十五厘米、向下移二十五厘米，砂盆侧从八十八增到一百五十三，沙发侧从一百一十二减到八十六。一个房间里的空间重新分给了两种动作。让一个人蹲下清砂、另一个人从沙发起身经过。两人都能按平时习惯行动，就保留新摆位。这里没有要买的新品，一次换位就是候选方案。 如果两侧都要用，可以保留原椅位，另试把盆旁的收纳箱移走。这是待复量的第三种摆法，要先看箱子的新位置会不会挡住去窗边端水。
+Keep the cats’ familiar spots.
 
-转场　最后一户把卧室也当双人工位，问题回到买之前。
+On screen: Identify the armchair and sofa as the replica rotates.
 
-──────────────
+Watch the armchair in the middle as the model turns. We are keeping the tray, beds and bowls where the cats know them. That leaves one decision for the household: how much of the shared floor should go to scooping and how much to moving around the sofa?
 
-15:30–16:30　三个案例　案例三 · 卧室与工作区 · 现状
-床边有空地，两张工作椅也要后退。
+Transition: Freeze the view and measure the original arrangement.
 
-画面提示　在扫描与副本中指出床、两把椅子和入口。
+────────────────
 
-先认出床和两把办公椅，再看从入口走到床的路线。家具静止时床边看起来有一块空地，但工作的人还要把椅子拉开。我们保留床、桌和两把椅子，把同一个猫窝的占地分别放到床侧和床尾。这样只换一个条件就能比较两种选择。
+12:30–13:45  |  Three cases  |  Case 2 · Original layout
 
-转场　先看最容易想到的床侧。
+The original layout leaves more room by the sofa.
 
-──────────────
+On screen: Trace the green and orange lines and name the objects at each end.
 
-16:30–17:35　三个案例　案例三 · 方案 A
-放床侧，猫窝离椅子只剩 29 cm。
+Resident: “Can I make more room for scooping and leave the pet supplies where they are?”
 
-画面提示　指绿色矩形，再沿短线指到办公椅。
+Example AI reply: “Try moving the armchair. Compare the space to crouch by the tray with the space to stand up from the sofa.”
 
-住户问　想保留床尾过道，还想在床边放窝，先检查什么？
-建议示例　先在床侧贴出 60 × 40 cm，两把椅子依次拉到起身位置。若会碰到猫窝，优先试床尾。
+The green line runs from the armchair to the litter tray. The orange one runs from the same armchair to the sofa. Both show the shortest distance between the outside edges in the model. The original layout gives the sofa side more room. Imagine one person standing up while another walks past with a cup. Keeping that extra width could matter to them. Now change the household priority. Suppose the task they struggle with every day is scooping the litter. Keep your eye on the orange line as we move the chair and give the person at the tray more room.
 
-假设店里看中一款长六十宽四十厘米的窝。注意量的是整个商品的外缘。摆在床侧，到较近办公椅的静态边距约二十九厘米。如果选择这里，最先要试的是两个人从书桌前起身。用户很自然会追问，有没有不动书桌的第二种办法。
+Transition: How much does each side gain or lose?
 
-转场　保持同一个尺寸，把猫窝移到床尾。
+────────────────
 
-──────────────
+13:45–15:30  |  Three cases  |  Case 2 · Choosing a layout
 
-17:35–19:15　三个案例　案例三 · 方案 B 与购买建议
-先试床尾，再决定要不要下单。
+Gain 65 cm by the tray. Give up 26 cm by the sofa.
 
-画面提示　对照两个绿色占地，最后把手指从入口划到床边。
+On screen: Let the audience compare the plans for two seconds before reading the changes.
 
-住户问　我们每天都用两张桌子，先看哪种尺寸和摆位？
-建议示例　先试外沿 60 × 40 cm、摆在床尾的款式。把椅子拉开，再沿入口走到床边，确认后下单。
+The two plans have the same orientation. The tray, bowls, beds and sofa stay put. On the right, the armchair has moved sixty-five centimetres left and twenty-five down on the plan. Look at the green line first. The gap by the tray increases from eighty-eight to one hundred and fifty-three centimetres. The orange gap at the sofa drops from one hundred and twelve to eighty-six. A household can act on this trade-off. Ask one person to scoop while the other gets up and walks past the sofa. If they both have room to move comfortably, keep the new layout. If both sides are busy, another option is to leave the chair in its original place and move the storage box instead. That option needs a new measurement and a check that the box still leaves a clear route to the water bowls.
 
-还是同一款候选。两张图里只动绿色猫窝，床尾给工作区多出七十二厘米。如果两个人每天都用桌子，先试床尾。若每天夜里都经过床尾，也应该走一遍那条路。采购建议是先按外尺寸六十乘四十筛选，把轮廓贴在床尾，同时拉椅、走路。如果实际商品外沿更大，就重新画轮廓测量。模型能支持这一档候选，但无法据此推出任意商品的最大尺寸。 如果住户更在意床尾通行，可以先保留床侧方案，试把闲置的那把椅子收进桌下。两个人同时办公时再拉出两把椅子，检查方案在最拥挤时是否仍合用。
+Transition: The last household shares a bedroom and workspace. They want an answer before they buy.
 
-转场　三户的提问不同，住户拿走的都是一个可以验证的决定。
+────────────────
 
-──────────────
+15:30–16:30  |  Three cases  |  Case 3 · Bedroom and shared workspace
 
-19:15–20:00　三个案例　回到住户的决定
-买什么尺寸、摆在哪、搬之前先试什么。
+Two desk chairs need room to pull back.
 
-画面提示　三张图各用一句收束，停在本页进入问答。
+On screen: Locate both chairs, the bed and the entrance in the scan and replica.
 
-第一户拿走了四件用品的位置和候选尺寸。第二户保留了猫熟悉的位置，知道挪椅以后哪边变宽、哪边变窄。第三户在下单前选出了先试的位置。我们的价值是让养宠家庭用日常语言说明哪些习惯要保留，就能看到建议如何影响整个房间。谢谢大家。
+Start with the bed and the two chairs. Now follow the path someone takes from the entrance to the bed. When nobody is sitting at the desks, the floor beside the bed looks available. During the working day, the chairs roll back into that space. We leave the desks, chairs and bed in place and try the same product footprint in two spots. That way the difference between the plans comes from where the cat bed goes.
 
-──────────────
+Transition: First try the obvious spot beside the bed.
 
-彩排时检验展示效果
+────────────────
 
-请一位没做过项目的同学看一遍。每个案例讲完，只问「这家应该先试什么？为什么？」第一户应能说出用品分区和一个外尺寸；第二户应能解释清砂侧与沙发侧的交换；第三户应能指出床尾优先的原因和下单前要做的动作。若只能复述一个数字，在对应页先用手指认出测量的两端，再解释数字。
+16:30–17:35  |  Three cases  |  Case 3 · Option A
 
-竞品部分控制在两分半钟。每张图只讲住户得到什么，把时间留给下一页同一句住户问题和 PawSpace 的具体回答。
+Beside the bed, the nearest chair is 29 cm away.
 
-时间锚点：第 8 分钟进第一户，第 11 分 30 秒进养猫客厅，第 15 分 30 秒进卧室。若超时，缩短轨迹和建模说明，保留每户的推荐及现场验证。
+On screen: Point to the green rectangle and follow the short line to the chair.
+
+Resident: “I want to keep the foot of the bed clear. What should I check beside the bed?”
+
+Example AI reply: “Mark out 60 × 40 cm beside the bed. Pull both chairs back to stand up. If either crosses the outline, try the foot of the bed.”
+
+Imagine finding a cat bed you like in a shop. Its outside dimensions are sixty by forty centimetres, including the padded sides. The green rectangle is that exact footprint on the floor. Here, beside the bed, the nearest desk chair is about twenty-nine centimetres away in its parked position. There is a good reason to want this spot: the route around the foot of the bed stays open. The question is whether both residents can still stand up from their desks. Tape out the rectangle and pull each chair back the way its user actually does.
+
+Transition: Keep the product size and try the foot of the bed.
+
+────────────────
+
+17:35–19:15  |  Three cases  |  Case 3 · Option B and purchase decision
+
+Try the foot of the bed before ordering.
+
+On screen: Compare the two green rectangles, then trace the walk from the door to the bed.
+
+Resident: “We use both desks every day. What size and position should we try first?”
+
+Example AI reply: “Try a 60 × 40 cm outer footprint at the foot of the bed. Pull the chairs out and walk to the bedside before placing the order.”
+
+The green rectangle is still sixty by forty. At the foot of the bed, the closest chair is now about one hundred and one centimetres away. That gives the work area seventy-two centimetres more clearance. For two people who use both desks every day, this is the spot to try first. Tape out the footprint, pull back both chairs, and walk from the door to the bed as you would at night. If a particular product is larger at the base or has a thick rim, repeat the test with its actual dimensions. The case supports a candidate size and a place to try it. If the household cares most about keeping the foot of the bed clear, it can revisit the other option and tuck a spare chair under its desk. The deciding test is what happens when both desks are occupied.
+
+Transition: Each household now has a decision it can test.
+
+────────────────
+
+19:15–20:00  |  Three cases  |  Three household decisions
+
+What size? Which spot? What should we try first?
+
+On screen: Give each household one sentence, then leave the three views up for questions.
+
+The first household leaves with four candidate sizes and places to try them. The second can keep the cats’ familiar spots and see exactly what moving a chair costs at the sofa. The third knows which spot to test before buying a bed. In each case, a resident can start with an ordinary question about life at home and see how a recommendation affects everyone who uses the room. Thank you.
+
+────────────────
+
+Rehearsal check
+
+Ask someone new to the project to watch. After each case, ask, “What should this household try first, and why?” Listen for one product footprint in the first case, the trade-off between scooping and standing up in the second, and a placement plus a physical check in the third. If the listener remembers just a number, point out what lies at both ends of the measurement.
+
+Allow two and a half minutes for the product comparison, including the PawSpace response. Give each competing product one sentence and leave time to show how PawSpace answers the resident’s question.
+
+Aim to reach the first case at 8:00, the second at 11:30 and the third at 15:30. If time is short, shorten the description of the camera path and modelling process so each household still gets its recommendation and on-site check.
