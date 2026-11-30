@@ -2,27 +2,72 @@ const chapters = ["User research","Competing tools","Room capture","3D reconstru
 const products = [
   {
     "name": "IKEA Kreativ",
+    "tag": "Retail AR preview",
     "img": "assets/products/ikea.jpg",
     "label": "Preview IKEA furniture in your own room",
-    "price": "Free",
-    "url": "https://www.ikea.com/us/en/customer-service/knowledge/articles/43460e1e-dd01-4fe8-86ac-74efecd7743f.html",
-    "credit": "https://www.ikea.com/us/en/newsroom/corporate-news/ikea-launches-new-ai-powered-digital-experience-empowering-customers-to-create-lifelike-room-designs-pub58c94890/"
+    "price": "$0 Free (IKEA Family login; human design from $149/room)",
+    "pricing": ["$0 Free", " (IKEA Family login to save). Optional human design from $149/room."],
+    "scanning": ["iOS LiDAR Full Room Scan", " & photo eraser. Auto-clears existing furniture; cloud-processed."],
+    "editing": ["IKEA 3D catalog only.", " Erase old pieces and preview IKEA items; cannot import owned non-IKEA gear."],
+    "petStatus": "no",
+    "petBadge": "✕ Not supported",
+    "petCheck": "Few IKEA pet SKUs only; no door-swing or daily care-route checks.",
+    "url": "https://www.ikea.com/us/en/home-design/",
+    "urlLabel": "Official page",
+    "credit": "https://www.ikea.com/us/en/newsroom/corporate-news/ikea-launches-new-ai-powered-digital-experience-empowering-customers-to-create-lifelike-room-designs-pub58c94890/",
+    "creditLabel": "Newsroom & image"
   },
   {
     "name": "Planner 5D",
+    "tag": "Consumer 2D/3D DIY",
     "img": "assets/products/planner.jpg",
     "label": "Scan a floor plan and try furniture layouts",
-    "price": "Free tier · Premium $59.99 billed annually",
+    "price": "Free · Premium $19.99/mo ($59.99/yr) · Pro $49.99/mo ($399.99/yr)",
+    "pricing": ["Free tier (~50% catalog).", " Premium $19.99/mo or $59.99/yr; Pro $49.99/mo ($399.99/yr). Scan Room costs AI credits (350 / 1,050)."],
+    "scanning": ["iOS LiDAR (RoomPlan)", " & select Android. Parametric plan + catalog stand-ins; cloud simplifies clutter."],
+    "editing": ["Full 2D/3D editor (10k+ items).", " Custom 3D upload needs Pro ($49.99/mo); manual aligning is tedious."],
+    "petStatus": "no",
+    "petBadge": "✕ Not supported",
+    "petCheck": "Lacks real pet-gear rims/drawers; no door-swing or chair-pull alerts.",
     "url": "https://planner5d.com/pricing",
-    "credit": "https://planner5d.com/ai-list/scan-your-room-and-turn-it-into-3d"
+    "urlLabel": "Pricing",
+    "credit": "https://planner5d.com/ai-list/scan-your-room-and-turn-it-into-3d",
+    "creditLabel": "Scan guide & image"
   },
   {
     "name": "magicplan",
+    "tag": "Pro field surveying",
     "img": "assets/products/magicplan.png",
     "label": "Measure a property and share floor plans and field reports",
-    "price": "First two projects free · paid plans priced per project",
-    "url": "https://magicplan.app/pricing",
-    "credit": "https://help.magicplan.app/create-and-view-3d-models-in-the-cloud"
+    "price": "Starter $0 (2 projects) · Team PRO $250–$400/mo · Solo IAP $12.99+/mo",
+    "pricing": ["Starter $0 (2 projects).", " Team PRO $250–$400/mo (≥10 proj/mo). Solo US App Store: Sketch $12.99/mo, Report $39.99, Estimate $89.99."],
+    "scanning": ["iOS LiDAR Auto-Scan", " (multi-room) & laser meter. Accurate walls/doors in cloud; no lived-in textures."],
+    "editing": ["Field markups & estimates.", " Built for contractors & insurance reports, not everyday home layouts."],
+    "petStatus": "no",
+    "petBadge": "✕ Not supported",
+    "petCheck": "Static wall/door numbers only; cannot test crouching or stroller pass.",
+    "url": "https://www.magicplan.app/pricing",
+    "urlLabel": "Pricing",
+    "credit": "https://help.magicplan.app/create-and-view-3d-models-in-the-cloud",
+    "creditLabel": "3D docs & image"
+  },
+  {
+    "name": "PawSpace (Ours)",
+    "tag": "Pet-home space planner",
+    "isOurs": true,
+    "img": "paw.png",
+    "label": "Local LiDAR room planning for real pet homes",
+    "price": "$0 free prototype · Local-first",
+    "pricing": ["$0 free open-source prototype.", " No subscription or credit wall; runs locally on user's LiDAR iPhone/iPad Pro."],
+    "scanning": ["Local RGB + metric Float32 LiDAR", " + ARKit poses. 2 cm TSDF keeps real furniture & home privacy."],
+    "editing": ["Textured scan ↔ CAD replica", " in synced views. Size from real floor gaps + planned plain-language prompts.*"],
+    "petStatus": "yes",
+    "petBadge": "✓ Core entry point",
+    "petCheck": "4 pet zones (bed, tray, bowls, bin) sized by outer rims + door-swing & walking route checks (60 cm path, chair pull).*",
+    "url": "https://github.com/SamMaoYS/PawSpace",
+    "urlLabel": "GitHub repo",
+    "credit": "index.html#compare",
+    "creditLabel": "Interactive demo"
   }
 ];
 const stops = [
@@ -49,22 +94,42 @@ const stops = [
     "id": "market",
     "chapter": 1,
     "time": "01:00–02:00",
-    "kicker": "One purchase, three tools",
-    "title": "What can I learn before I buy a cat bed?",
-    "body": "IKEA shows how a product looks at home. Planner 5D lets me try furniture layouts. magicplan gives me a measured plan of the room.",
+    "kicker": "Part 2 · Competing tools & positioning",
+    "title": "Three room tools, one gap for pet homes.",
+    "body": "Existing tools focus on catalog swaps, generic DIY remodeling, or B2B floor plans. PawSpace fills the gap: keep your real furniture in true meters, pick sizes from real gaps, and check doors and daily routes.",
+    "facts": [
+      [
+        "PawSpace entry point",
+        "Owned gear + routes"
+      ],
+      [
+        "Cost & privacy",
+        "$0 · Local LiDAR"
+      ]
+    ],
     "frames": [],
-    "talk": "On the left, IKEA Kreativ lets me see catalogue furniture in my space. I would use it if I wanted to know how an IKEA piece looked next to the bed. In the middle is the starting screen for a Planner 5D project. I can build a layout, and the Premium plan includes item resizing and AI design tools. On the right, magicplan turns site measurements into a floor plan I can share. The prices use different units, so read each price beside the job it buys. Now imagine my partner looking over my shoulder and asking a very practical question. Tomorrow morning, will both of us still be able to use our desks?",
-    "action": "Point to each official product image and describe what a resident takes away.",
-    "bridge": "Here is how that question plays out in PawSpace.",
+    "talk": "Before building PawSpace, we compared three popular room tools. All prices here are US prices in US dollars, checked on November 29, 2026. First is IKEA Kreativ. It is free and scans with LiDAR, but it clears your room to sell IKEA furniture. You cannot test your own litter tray or food bin. Second is Planner 5D. It is great for general 2D and 3D room design, but it uses subscriptions and AI credits—Premium is 19.99 a month or 59.99 a year, scanning costs credits, and custom 3D uploads need the 49.99 Pro plan. Third is magicplan. It gives accurate measurements, but after two free projects it targets B2B teams at 250 to 400 dollars a month, or 12.99 a month solo. More importantly, look at the bottom row: none of these tools checks pet supplies, door swings, or daily walking paths. That is PawSpace’s entry point. We keep your real furniture in true meters, run locally for privacy, and focus directly on pet sizes and walking routes.",
+    "action": "Sweep across IKEA Kreativ, Planner 5D and magicplan, pause on the 'Not supported' row, then point to the green PawSpace column.",
+    "bridge": "Let’s see how PawSpace answers a real pet question.",
     "kind": "market"
   },
   {
     "id": "market-answer",
     "chapter": 1,
     "time": "02:00–03:00",
-    "kicker": "PawSpace in use",
+    "kicker": "PawSpace in use · Positioning example",
     "title": "“We both need desk space. What size cat bed should we try?”",
-    "body": "A resident describes a routine they want to keep. PawSpace uses the room layout to suggest a placement and the outside dimensions to shop for.",
+    "body": "Instead of drawing a floor plan or guessing sizes, residents state the routine they want to keep. PawSpace compares real clearances and gives an outer size to shop for.",
+    "facts": [
+      [
+        "Outer size to shop",
+        "60 × 40 cm"
+      ],
+      [
+        "Extra chair space",
+        "+72 cm at foot"
+      ]
+    ],
     "frames": [
       {
         "src": "assets/final/73-A.webp",
@@ -93,11 +158,16 @@ const stops = [
         ]
       }
     ],
-    "talk": "The resident has already told us what matters: two people need to get up from their desks, and the cat bed can move. Look at the green rectangle. It is the same size in both plans, but the nearest chair is much farther away on the right. That gives the resident a product size to look for, a place to try it and a reason for the choice. They can ask in everyday language without drawing a floor plan or learning CAD. We prepared this example exchange from the case measurements. Later we will return to this bedroom and see what happens if keeping the path past the bed matters more.",
-    "action": "Point to the green footprint, then to the nearest chair in both views.",
-    "bridge": "First we need to know where the furniture is and how much floor it occupies.",
+    "talk": "Here is a quick example of PawSpace in action. Two people share this bedroom with two desks, and they want to add a cat bed. Look at the green rectangle—it is the same 60 by 40 centimetre bed in both views. On the left, beside the bed, the nearest desk chair is only 29 centimetres away. When someone stands up, the chair hits the bed. On the right, at the foot of the bed, the nearest chair is 101 centimetres away—that is 72 centimetres more room. So before buying anything, the user gets three clear answers: what size to buy, where to put it, and what to check at home—without learning CAD. Next, my teammate will show how we capture the real room.",
+    "action": "Point to the 29 cm gap on the left, then the 101 cm gap on the right.",
+    "bridge": "First we need to capture the real furniture and floor space.",
     "question": "Both spots look empty. Which one should we try first?",
-    "reply": "Try a 60 × 40 cm footprint at the foot of the bed. That leaves about 72 cm more space to the nearest chair. Pull both chairs back as you normally would."
+    "reply": "Try a 60 × 40 cm footprint at the foot of the bed. That leaves about 72 cm more space to the nearest chair. Pull both chairs back as you normally would.",
+    "pillars": [
+      ["01 · Size from real gaps", "Keep real furniture in true meters and set outer sizes before buying."],
+      ["02 · Local & low-friction", "Keep scans on-device; paired scan + CAD views remove CAD guesswork."],
+      ["03 · Dynamic route checks", "Verify door swings, chair pull-back, and everyday pet-care walkways."]
+    ]
   },
   {
     "id": "capture",
